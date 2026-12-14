@@ -1,8 +1,444 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-11-15T20:18:48.070Z",
+  "generated_at": "2026-12-14T22:34:36.580Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "BR-PA-2026-1211-BAIXO-TAPAJOS-ALTER-DO-CHAO",
+      "title": {
+        "pt": "Fiscalização apura ocupação irregular em Alter do Chão",
+        "en": "Enforcement action investigates irregular land occupation in Alter do Chão",
+        "es": "Fiscalización investiga ocupación irregular en Alter do Chão"
+      },
+      "summary": {
+        "pt": "O MJSP informou um flagrante em ação sobre invasão de terra pública.",
+        "en": "The justice ministry reported one arrest in an action concerning public-land occupation.",
+        "es": "El ministerio informó de una detención en una acción por ocupación de tierra pública."
+      },
+      "case_context": {
+        "pt": "[O] O MJSP informou um flagrante em ação sobre invasão de terra pública. A nota não identifica quem causou incêndios anteriores na área. É ação distinta da vistoria no PAE Vila Nova.\nFontes: [O] https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/",
+        "en": "[O] The justice ministry reported one arrest in an action concerning public-land occupation. The release does not identify who started earlier fires. This is distinct from the PAE Vila Nova inspection.\nSources: [O] https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/",
+        "es": "[O] El ministerio informó de una detención en una acción por ocupación de tierra pública. El comunicado no identifica quién inició incendios anteriores. Es una acción distinta de la inspección en PAE Vila Nova.\nFuentes: [O] https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/"
+      },
+      "primary_crime_type": "LAND_GRABBING",
+      "crime_types": [
+        "LAND_GRABBING"
+      ],
+      "operation_name": "Ação federal no baixo Tapajós: Alter do Chão",
+      "agencies": [
+        "Polícia Federal",
+        "Força Nacional de Segurança Pública"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented enforcement action does not establish guilt.",
+      "occurred_at": "2026-12-11",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-11",
+      "added_at": "2026-12-14T22:34:07.130Z",
+      "updated_at": "2026-12-14T22:34:07.130Z",
+      "backfill": true,
+      "location": {
+        "name": "Alter do Chão, Santarém (referência municipal)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -2.438,
+        "lon": -54.699,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Existing Santarém municipal reference. Not an intervention coordinate."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "MJSP",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/",
+          "published_at": "2026-12-11",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Ação federal no baixo Tapajós: Alter do Chão"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-2026-1211-BAIXO-TAPAJOS-PAE-VILA-NOVA",
+      "title": {
+        "pt": "Vistoria constata ampliação de construções em área embargada no PAE Vila Nova",
+        "en": "Inspection finds expanded buildings in an embargoed area at PAE Vila Nova",
+        "es": "Inspección constata construcciones ampliadas en un área embargada del PAE Vila Nova"
+      },
+      "summary": {
+        "pt": "O MJSP relatou ampliação de construções em área embargada desde 2021 e multada em 2025; um suspeito foi levado à delegacia.",
+        "en": "The justice ministry reported expanded buildings in an area embargoed since 2021 and fined in 2025; one suspect was taken to a police station.",
+        "es": "El ministerio informó de ampliación de construcciones en un área embargada desde 2021 y multada en 2025; un sospechoso fue trasladado a una comisaría."
+      },
+      "case_context": {
+        "pt": "[O] O MJSP relatou ampliação de construções em área embargada desde 2021 e multada em 2025; um suspeito foi levado à delegacia. O embargo e a multa são antecedentes, não ocorrências novas. A nota não atribui autoria dos incêndios.\nFontes: [O] https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/",
+        "en": "[O] The justice ministry reported expanded buildings in an area embargoed since 2021 and fined in 2025; one suspect was taken to a police station. The embargo and fine are earlier proceedings, not new events. The release does not attribute the fires.\nSources: [O] https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/",
+        "es": "[O] El ministerio informó de ampliación de construcciones en un área embargada desde 2021 y multada en 2025; un sospechoso fue trasladado a una comisaría. El embargo y la multa son antecedentes, no nuevos hechos. El comunicado no atribuye la autoría de los incendios.\nFuentes: [O] https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/"
+      },
+      "primary_crime_type": "OTHER_ENVIRONMENTAL_CRIME",
+      "crime_types": [
+        "OTHER_ENVIRONMENTAL_CRIME"
+      ],
+      "operation_name": "Ação federal no baixo Tapajós: PAE Vila Nova",
+      "agencies": [
+        "Ibama",
+        "Polícia Rodoviária Federal",
+        "Força Nacional de Segurança Pública"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented enforcement action does not establish guilt.",
+      "occurred_at": "2026-12-11",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-11",
+      "added_at": "2026-12-14T22:34:07.130Z",
+      "updated_at": "2026-12-14T22:34:07.130Z",
+      "backfill": true,
+      "location": {
+        "name": "PAE Vila Nova, região do Chapadão (referência municipal: Prainha)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -1.81,
+        "lon": -53.48,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "INCRA/DOU identifies SIPRA SM0276000 in Prainha; IBGE map 1506005_MM provides the municipal seat. Not an intervention coordinate."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "MJSP",
+          "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/operacoes-federais-resultam-em-prisoes-por-crimes-ambientais-e-invasao-de-terras-no-para/",
+          "published_at": "2026-12-11",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Ação federal no baixo Tapajós: PAE Vila Nova"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-RR-2026-1206-BOA-VISTA-CANARIOS",
+      "title": {
+        "pt": "PF apreende 122 canários-da-terra em Boa Vista",
+        "en": "Federal Police seize 122 saffron finches in Boa Vista",
+        "es": "Policía Federal incauta 122 jilgueros dorados en Boa Vista"
+      },
+      "summary": {
+        "pt": "A PF informou apreensão de 122 canários-da-terra no aeroporto, dois encontrados mortos, e uma prisão em flagrante.",
+        "en": "Federal Police reported seizing 122 saffron finches at the airport, two found dead, and one arrest.",
+        "es": "La Policía Federal informó de la incautación de 122 jilgueros dorados en el aeropuerto, dos hallados muertos, y una detención."
+      },
+      "case_context": {
+        "pt": "[O] A PF informou apreensão de 122 canários-da-terra no aeroporto, dois encontrados mortos, e uma prisão em flagrante. As aves resgatadas seguiram ao Cetas. A PF não informou destino pretendido nem local de captura.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr/",
+        "en": "[O] Federal Police reported seizing 122 saffron finches at the airport, two found dead, and one arrest. The rescued birds were taken to a wildlife triage centre. Police did not report the intended destination or capture site.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr/",
+        "es": "[O] La Policía Federal informó de la incautación de 122 jilgueros dorados en el aeropuerto, dos hallados muertos, y una detención. Las aves rescatadas fueron trasladadas a un centro de atención de fauna. No se informó el destino previsto ni el lugar de captura.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr/"
+      },
+      "primary_crime_type": "WILDLIFE_TRAFFICKING",
+      "crime_types": [
+        "WILDLIFE_TRAFFICKING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Polícia Federal",
+        "Ibama (Cetas)"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented enforcement action does not establish guilt.",
+      "occurred_at": "2026-12-06",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-07",
+      "added_at": "2026-12-14T22:34:07.130Z",
+      "updated_at": "2026-12-14T22:34:07.130Z",
+      "backfill": true,
+      "location": {
+        "name": "Boa Vista (referência municipal)",
+        "admin1": "Roraima",
+        "country": "Brazil",
+        "lat": 2.823,
+        "lon": -60.674,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Existing Boa Vista municipal reference. Not an intervention coordinate."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-apreende-122-canarios-da-terra-e-prende-homem-por-trafico-de-animais-no-aeroporto-de-boa-vista-rr/",
+          "published_at": "2026-12-07",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1206-ITAYUBA",
+      "title": {
+        "pt": "Itá’yuba investiga garimpo ilegal e lavagem no Amazonas",
+        "en": "Itá’yuba investigates illegal mining and money laundering in Amazonas",
+        "es": "Itá’yuba investiga minería ilegal y lavado de activos en Amazonas"
+      },
+      "summary": {
+        "pt": "A PF deflagrou em Jutaí e Manaus ação sobre suspeitas de garimpo, lavagem e danos em áreas protegidas.",
+        "en": "Federal Police launched an action in Jutaí and Manaus on suspected illegal mining, money laundering and damage in protected areas.",
+        "es": "La Policía Federal inició una acción en Jutaí y Manaus por presunta minería ilegal, lavado y daños en áreas protegidas."
+      },
+      "case_context": {
+        "pt": "[O] A PF deflagrou em Jutaí e Manaus ação sobre suspeitas de garimpo, lavagem e danos em áreas protegidas. A investigação deriva da Fênix-Juami de 2023. A nota não traz balanço final de prisões ou apreensões.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-organizacao-criminosa-envolvida-em-garimpo-ilegal-no-amazonas/",
+        "en": "[O] Federal Police launched an action in Jutaí and Manaus on suspected illegal mining, money laundering and damage in protected areas. The investigation follows Fênix-Juami in 2023. The release gives no final tally of arrests or seizures.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-organizacao-criminosa-envolvida-em-garimpo-ilegal-no-amazonas/",
+        "es": "[O] La Policía Federal inició una acción en Jutaí y Manaus por presunta minería ilegal, lavado y daños en áreas protegidas. La investigación deriva de Fênix-Juami, de 2023. El comunicado no ofrece balance final de detenciones ni incautaciones.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-organizacao-criminosa-envolvida-em-garimpo-ilegal-no-amazonas/"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Itá’yuba",
+      "agencies": [
+        "Polícia Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented enforcement action does not establish guilt.",
+      "occurred_at": "2026-12-06",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-06",
+      "added_at": "2026-12-14T22:34:07.130Z",
+      "updated_at": "2026-12-14T22:34:07.130Z",
+      "backfill": true,
+      "location": {
+        "name": "Jutaí e Manaus (referência municipal: Manaus)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -3.119,
+        "lon": -60.022,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Existing Manaus administrative reference for one of the municipalities named by police. Not an intervention coordinate."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-organizacao-criminosa-envolvida-em-garimpo-ilegal-no-amazonas/",
+          "published_at": "2026-12-06",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Itá’yuba"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-2026-1205-OBIDOS-TRACAJAS",
+      "title": {
+        "pt": "Fiscalização resgata 14 tracajás em Óbidos",
+        "en": "Inspectors rescue 14 yellow-spotted river turtles in Óbidos",
+        "es": "Fiscalización rescata 14 taricayas en Óbidos"
+      },
+      "summary": {
+        "pt": "Autoridades resgataram 14 tracajás vivos na várzea e relataram vestígios de abate de outros exemplares.",
+        "en": "Authorities rescued 14 live yellow-spotted river turtles in the floodplain and reported evidence that others were killed.",
+        "es": "Las autoridades rescataron 14 taricayas vivas en la llanura inundable y reportaron indicios de sacrificio de otros ejemplares."
+      },
+      "case_context": {
+        "pt": "[O] Autoridades resgataram 14 tracajás vivos na várzea e relataram vestígios de abate de outros exemplares. O relato não confirma venda nem destino comercial.\nFontes: [O] https://obidos.pa.gov.br/operacao-conjunta-resgata-14-tracajas-na-regiao-de-varzea-de-obidos-apos-video-circular-nas-redes/",
+        "en": "[O] Authorities rescued 14 live yellow-spotted river turtles in the floodplain and reported evidence that others were killed. The account does not establish a sale or commercial destination.\nSources: [O] https://obidos.pa.gov.br/operacao-conjunta-resgata-14-tracajas-na-regiao-de-varzea-de-obidos-apos-video-circular-nas-redes/",
+        "es": "[O] Las autoridades rescataron 14 taricayas vivas en la llanura inundable y reportaron indicios de sacrificio de otros ejemplares. El informe no confirma venta ni destino comercial.\nFuentes: [O] https://obidos.pa.gov.br/operacao-conjunta-resgata-14-tracajas-na-regiao-de-varzea-de-obidos-apos-video-circular-nas-redes/"
+      },
+      "primary_crime_type": "WILDLIFE_CRIME",
+      "crime_types": [
+        "WILDLIFE_CRIME"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Secretaria Municipal de Meio Ambiente de Óbidos",
+        "Polícia Militar do Pará"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented enforcement action does not establish guilt.",
+      "occurred_at": "2026-12-05",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-07",
+      "added_at": "2026-12-14T22:34:07.130Z",
+      "updated_at": "2026-12-14T22:34:07.130Z",
+      "backfill": true,
+      "location": {
+        "name": "Óbidos, região de várzea (referência municipal)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -1.918,
+        "lon": -55.516,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE municipal map, Óbidos city seat. Not an intervention coordinate."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Prefeitura de Óbidos",
+          "url": "https://obidos.pa.gov.br/operacao-conjunta-resgata-14-tracajas-na-regiao-de-varzea-de-obidos-apos-video-circular-nas-redes/",
+          "published_at": "2026-12-07",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-MT-2026-1204-EIXO-163",
+      "title": {
+        "pt": "Eixo 163 apreende mais de 5.500 m³ de madeira",
+        "en": "Eixo 163 seizes more than 5,500 m³ of timber",
+        "es": "Eixo 163 incauta más de 5.500 m³ de madera"
+      },
+      "summary": {
+        "pt": "PRF e Ibama informaram mais de 5.500 m³ de madeira e cerca de 200 g de ouro apreendidos na divisa PA–MT.",
+        "en": "PRF and Ibama reported more than 5,500 m³ of timber and about 200 g of gold seized near the Pará–Mato Grosso border.",
+        "es": "La PRF y el Ibama informaron de más de 5.500 m³ de madera y unos 200 g de oro incautados en el límite de Pará y Mato Grosso."
+      },
+      "case_context": {
+        "pt": "[O] PRF e Ibama informaram mais de 5.500 m³ de madeira e cerca de 200 g de ouro apreendidos na divisa PA–MT. O balanço de 9/12 cobre duas etapas, 18–25/11 e 30/11–4/12, sem discriminar os volumes por ocorrência.\nFontes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/mato-grosso/2026/dezembro/prf-encerra-operacao-eixo-163-com-apreensao-historica-de-madeira-na-divisa-entre-para-e-mato-grosso",
+        "en": "[O] PRF and Ibama reported more than 5,500 m³ of timber and about 200 g of gold seized near the Pará–Mato Grosso border. The 9 December balance covers 18–25 November and 30 November–4 December; volumes are not broken down by incident.\nSources: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/mato-grosso/2026/dezembro/prf-encerra-operacao-eixo-163-com-apreensao-historica-de-madeira-na-divisa-entre-para-e-mato-grosso",
+        "es": "[O] La PRF y el Ibama informaron de más de 5.500 m³ de madera y unos 200 g de oro incautados en el límite de Pará y Mato Grosso. El balance del 9 de diciembre abarca dos fases, del 18 al 25 de noviembre y del 30 de noviembre al 4 de diciembre, sin desglosar cantidades por hecho.\nFuentes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/mato-grosso/2026/dezembro/prf-encerra-operacao-eixo-163-com-apreensao-historica-de-madeira-na-divisa-entre-para-e-mato-grosso"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": "Eixo 163",
+      "agencies": [
+        "Polícia Rodoviária Federal",
+        "Ibama"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented enforcement action does not establish guilt.",
+      "occurred_at": "2026-12-04",
+      "occurred_at_precision": "verified phases 2026-11-18 to 2026-11-25 and 2026-11-30 to 2026-12-04; end day used as reference",
+      "published_at": "2026-12-09",
+      "added_at": "2026-12-14T22:34:07.130Z",
+      "updated_at": "2026-12-14T22:34:07.130Z",
+      "backfill": true,
+      "location": {
+        "name": "Divisa PA–MT (referência regional: Guarantã do Norte)",
+        "admin1": "Pará / Mato Grosso",
+        "country": "Brazil",
+        "lat": -9.46,
+        "lon": -54.9,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE map 5104104 provides reference seat; ANTT documents BR-163 crossing in the region. Not an intervention coordinate."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/mato-grosso/2026/dezembro/prf-encerra-operacao-eixo-163-com-apreensao-historica-de-madeira-na-divisa-entre-para-e-mato-grosso",
+          "published_at": "2026-12-09",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Eixo 163"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-2026-1119-ACARI-PA26",
+      "title": {
+        "pt": "Acari PA26 apreende 1.446 peixes ornamentais em Altamira",
+        "en": "Acari PA26 seizes 1,446 ornamental fish in Altamira",
+        "es": "Acari PA26 incauta 1.446 peces ornamentales en Altamira"
+      },
+      "summary": {
+        "pt": "O Ibama apreendeu 1.446 peixes ornamentais e lavrou seis autos, com R$ 86.320 em multas, em fiscalização de comércio irregular.",
+        "en": "Ibama seized 1,446 ornamental fish and issued six violation notices totalling BRL 86,320 in fines in an operation targeting irregular trade.",
+        "es": "El Ibama incautó 1.446 peces ornamentales y emitió seis actas por 86.320 reales en multas en una acción contra comercio irregular."
+      },
+      "case_context": {
+        "pt": "[O] O Ibama apreendeu 1.446 peixes ornamentais e lavrou seis autos, com R$ 86.320 em multas, em fiscalização de comércio irregular. Ação de 9 a 19/11, publicada em 10/12. O informe não lista as espécies ou destino de exportação. Os autos não são novas ocorrências.\nFontes: [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-aplica-cerca-de-r-86-mil-em-multas-e-apreende-1-446-peixes-ornamentais-durante-operacao-em-altamira/",
+        "en": "[O] Ibama seized 1,446 ornamental fish and issued six violation notices totalling BRL 86,320 in fines in an operation targeting irregular trade. The operation ran on 9–19 November, with results published on 10 December. The release names no species or export destination. The notices are not separate events.\nSources: [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-aplica-cerca-de-r-86-mil-em-multas-e-apreende-1-446-peixes-ornamentais-durante-operacao-em-altamira/",
+        "es": "[O] El Ibama incautó 1.446 peces ornamentales y emitió seis actas por 86.320 reales en multas en una acción contra comercio irregular. La acción tuvo lugar del 9 al 19 de noviembre, con balance publicado el 10 de diciembre. No se identifican especies ni destino de exportación. Las actas no son hechos separados.\nFuentes: [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-aplica-cerca-de-r-86-mil-em-multas-e-apreende-1-446-peixes-ornamentais-durante-operacao-em-altamira/"
+      },
+      "primary_crime_type": "WILDLIFE_TRAFFICKING",
+      "crime_types": [
+        "WILDLIFE_TRAFFICKING"
+      ],
+      "operation_name": "Acari PA26",
+      "agencies": [
+        "Ibama"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented enforcement action does not establish guilt.",
+      "occurred_at": "2026-11-19",
+      "occurred_at_precision": "verified range 2026-11-09 to 2026-11-19; end day used as reference",
+      "published_at": "2026-12-10",
+      "added_at": "2026-12-14T22:34:07.130Z",
+      "updated_at": "2026-12-14T22:34:07.130Z",
+      "backfill": true,
+      "location": {
+        "name": "Altamira (referência municipal)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -3.21,
+        "lon": -52.22,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE Altamira municipal statistical map 1500602, city seat. Not an intervention coordinate."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Ibama",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-aplica-cerca-de-r-86-mil-em-multas-e-apreende-1-446-peixes-ornamentais-durante-operacao-em-altamira/",
+          "published_at": "2026-12-10",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Acari PA26"
+      ],
+      "evidence_notes": ""
+    },
     {
       "id": "BR-RO-2026-1113-OURO-ALHEIO",
       "title": {

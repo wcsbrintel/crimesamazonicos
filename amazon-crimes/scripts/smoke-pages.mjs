@@ -1,4 +1,5 @@
 import process from 'node:process';
+import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright-core');
@@ -46,6 +47,31 @@ async function load(){
   }
 }
 try {
+  // Check the actual published access gate without credentials, including direct links to subpages.
+  for(const path of ['','news.html','how-it-works.html']){
+    const protectedRequests=[];
+    const watch=req=>{if(/\.html\.txt(?:\?|$)|\/assets\/js\/app\.js(?:\?|$)|\/data\/events\.json(?:\?|$)/.test(req.url()))protectedRequests.push(req.url());};
+    page.on('request',watch);
+    await page.goto(new URL(path,root).toString(),{waitUntil:'domcontentloaded',timeout:60000});
+    await page.locator('#gate-form').waitFor({state:'visible',timeout:15000});
+    assert(await page.locator('#gate-email').count()===1,'Missing shared login on '+path);
+    assert(await page.locator('#stat-total').count()===0,'Protected interface rendered before login');
+    assert(protectedRequests.length===0,'Protected application loaded without login');
+    page.off('request',watch);
+  }
+  // Existing application regression tests run in an isolated Playwright context,
+  // serving checked-out HTML fixtures while leaving production authorization untouched.
+  const htmlFixtures=new Map();
+  for(const name of ['index.html','news.html','how-it-works.html']){
+    htmlFixtures.set(name,await readFile(new URL('../public/'+name+'.txt',import.meta.url),'utf8'));
+  }
+  await context.route(url=>url.origin===root.origin&&url.pathname.startsWith(root.pathname),async route=>{
+    const u=new URL(route.request().url()),rel=u.pathname.slice(root.pathname.length)||'index.html';
+    if(route.request().isNavigationRequest()&&htmlFixtures.has(rel)){
+      return route.fulfill({status:200,contentType:'text/html; charset=utf-8',body:htmlFixtures.get(rel)});
+    }
+    return route.continue();
+  });
   await load();
   const state=await page.evaluate(()=>({
     total:Number(document.querySelector('#stat-total')?.textContent.replace(/[^0-9]/g,'')),

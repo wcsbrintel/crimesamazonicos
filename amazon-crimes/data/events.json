@@ -1,8 +1,1203 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-14T22:34:36.580Z",
+  "generated_at": "2026-12-28T17:59:26.765Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "BR-AM-2026-1223-TAMOIOTATA-6-ETAPA-16",
+      "title": {
+        "pt": "Ipaam conclui etapa de fiscalização e embargos em Parintins",
+        "en": "Ipaam concludes enforcement phase and issues embargoes in Parintins",
+        "es": "Ipaam concluye una fase de fiscalización con embargos en Parintins"
+      },
+      "summary": {
+        "pt": "A 16ª etapa resultou em 14 embargos cautelares cobrindo cerca de 1.405 hectares atingidos por queimadas, e uma multa de R$ 1 mil. O balanço é de uma etapa, não de 14 ocorrências independentes; a autoria dos incêndios segue em análise.",
+        "en": "The 16th phase resulted in 14 precautionary embargoes over roughly 1,405 hectares affected by fires and one fine of BRL 1,000. This is a phase-level result, not 14 separate events; responsibility for the fires remains under review.",
+        "es": "La fase 16 resultó en 14 embargos cautelares sobre unas 1.405 hectáreas afectadas por incendios y una multa de 1.000 reales. Es un balance de fase, no 14 hechos separados; la autoría de los incendios sigue en análisis."
+      },
+      "case_context": {
+        "pt": "[O] A 16ª etapa resultou em 14 embargos cautelares cobrindo cerca de 1.405 hectares atingidos por queimadas, e uma multa de R$ 1 mil. O balanço é de uma etapa, não de 14 ocorrências independentes; a autoria dos incêndios segue em análise.\nFontes: [O] https://folhadeparintins.com.br/ipaam-embarga-area-de-14-mil-hectares-em-parintins-apos-queimadas-extensao-equivale-a-quase-2-mil-campos-de-futebol/ | [O] https://www.riosdenoticias.com.br/ipaam-interdita-area-de-quase-2-mil-campos-de-futebol-apos-queimadas-em-parintins/",
+        "en": "[O] The 16th phase resulted in 14 precautionary embargoes over roughly 1,405 hectares affected by fires and one fine of BRL 1,000. This is a phase-level result, not 14 separate events; responsibility for the fires remains under review.\nSources: [O] https://folhadeparintins.com.br/ipaam-embarga-area-de-14-mil-hectares-em-parintins-apos-queimadas-extensao-equivale-a-quase-2-mil-campos-de-futebol/ | [O] https://www.riosdenoticias.com.br/ipaam-interdita-area-de-quase-2-mil-campos-de-futebol-apos-queimadas-em-parintins/",
+        "es": "[O] La fase 16 resultó en 14 embargos cautelares sobre unas 1.405 hectáreas afectadas por incendios y una multa de 1.000 reales. Es un balance de fase, no 14 hechos separados; la autoría de los incendios sigue en análisis.\nFuentes: [O] https://folhadeparintins.com.br/ipaam-embarga-area-de-14-mil-hectares-em-parintins-apos-queimadas-extensao-equivale-a-quase-2-mil-campos-de-futebol/ | [O] https://www.riosdenoticias.com.br/ipaam-interdita-area-de-quase-2-mil-campos-de-futebol-apos-queimadas-em-parintins/"
+      },
+      "primary_crime_type": "OTHER_ENVIRONMENTAL_CRIME",
+      "crime_types": [
+        "OTHER_ENVIRONMENTAL_CRIME"
+      ],
+      "operation_name": "Tamoiotatá 6 — etapa 16",
+      "agencies": [
+        "Instituto de Proteção Ambiental do Amazonas"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-23",
+      "occurred_at_precision": "phase end day reported; embargo dates not individually reported",
+      "published_at": "2026-12-23",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Vila Amazônia, Parintins (referência municipal)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -2.63,
+        "lon": -56.73,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal estatístico 1303403 (sede). Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Folha de Parintins",
+          "url": "https://folhadeparintins.com.br/ipaam-embarga-area-de-14-mil-hectares-em-parintins-apos-queimadas-extensao-equivale-a-quase-2-mil-campos-de-futebol/",
+          "published_at": "2026-12-23",
+          "source_type": "news"
+        },
+        {
+          "publisher": "Rios de Notícias",
+          "url": "https://www.riosdenoticias.com.br/ipaam-interdita-area-de-quase-2-mil-campos-de-futebol-apos-queimadas-em-parintins/",
+          "published_at": "2026-12-23",
+          "source_type": "news"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Tamoiotatá 6 — etapa 16"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-2026-1200-PYROS-II-CACHOEIRA-SECA",
+      "title": {
+        "pt": "Pyros II inutiliza serrarias na TI Cachoeira Seca",
+        "en": "Pyros II disables sawmills in Cachoeira Seca Indigenous Land",
+        "es": "Pyros II inutiliza aserraderos en la Tierra Indígena Cachoeira Seca"
+      },
+      "summary": {
+        "pt": "O balanço registra duas serrarias móveis e dois acampamentos inutilizados na terra indígena, sem data exata para esta ação. Os totais estaduais da operação não foram atribuídos ao local.",
+        "en": "The report lists two mobile sawmills and two camps disabled on Indigenous land, without an exact day. Statewide operation totals were not attributed to this site.",
+        "es": "El balance registra dos aserraderos móviles y dos campamentos inutilizados en la tierra indígena, sin fecha exacta. Los totales de la operación estatal no se atribuyeron a este lugar."
+      },
+      "case_context": {
+        "pt": "[O] O balanço registra duas serrarias móveis e dois acampamentos inutilizados na terra indígena, sem data exata para esta ação. Os totais estaduais da operação não foram atribuídos ao local.\nFontes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para",
+        "en": "[O] The report lists two mobile sawmills and two camps disabled on Indigenous land, without an exact day. Statewide operation totals were not attributed to this site.\nSources: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para",
+        "es": "[O] El balance registra dos aserraderos móviles y dos campamentos inutilizados en la tierra indígena, sin fecha exacta. Los totales de la operación estatal no se atribuyeron a este lugar.\nFuentes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": "Pyros II — Cachoeira Seca",
+      "agencies": [
+        "Ibama",
+        "Polícia Rodoviária Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": null,
+      "occurred_at_precision": "exact operation day not reported; official balance published 2026-12-21",
+      "published_at": "2026-12-21",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Terra Indígena Cachoeira Seca (referência regional: Altamira)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -3.21,
+        "lon": -52.22,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Funai registra a TI em Altamira, Placas e Uruará; referência cartográfica do IBGE para Altamira. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Terra Indígena Cachoeira Seca"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para",
+          "published_at": "2026-12-21",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Pyros II — Cachoeira Seca"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-MT-2026-1220-JUARA-MADEIRA",
+      "title": {
+        "pt": "Polícia Ambiental apreende madeira durante fiscalização em Juara",
+        "en": "Environmental Police seize timber during inspection in Juara",
+        "es": "Policía Ambiental incauta madera durante una inspección en Juara"
+      },
+      "summary": {
+        "pt": "Dois relatos locais registram cerca de 230 toras, somando 432 m³, apreendidas em ação de 19–20/12. As espécies não foram informadas; não há apreensão de animais documentada.",
+        "en": "Two local reports record about 230 logs totalling 432 m³ seized in an action on 19–20 December. They did not identify the species or document any animal seizures.",
+        "es": "Dos medios locales registran unas 230 trozas, con un volumen de 432 m³, incautadas el 19–20 de diciembre. No informaron especies ni decomisos de animales."
+      },
+      "case_context": {
+        "pt": "[O] Dois relatos locais registram cerca de 230 toras, somando 432 m³, apreendidas em ação de 19–20/12. As espécies não foram informadas; não há apreensão de animais documentada.\nFontes: [O] https://diariodaserra.com.br/noticia/pm-ambiental-apreende-432-m-de-madeira-extraida-ilegalmente-em | [O] https://radiotucunare.com.br/exploracao-ilegal-de-madeira-foi-alvo-de-operacao-da-policia-ambiental-na-zona-rural-de-juara/",
+        "en": "[O] Two local reports record about 230 logs totalling 432 m³ seized in an action on 19–20 December. They did not identify the species or document any animal seizures.\nSources: [O] https://diariodaserra.com.br/noticia/pm-ambiental-apreende-432-m-de-madeira-extraida-ilegalmente-em | [O] https://radiotucunare.com.br/exploracao-ilegal-de-madeira-foi-alvo-de-operacao-da-policia-ambiental-na-zona-rural-de-juara/",
+        "es": "[O] Dos medios locales registran unas 230 trozas, con un volumen de 432 m³, incautadas el 19–20 de diciembre. No informaron especies ni decomisos de animales.\nFuentes: [O] https://diariodaserra.com.br/noticia/pm-ambiental-apreende-432-m-de-madeira-extraida-ilegalmente-em | [O] https://radiotucunare.com.br/exploracao-ilegal-de-madeira-foi-alvo-de-operacao-da-policia-ambiental-na-zona-rural-de-juara/"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": "Operação Amazônia — Juara",
+      "agencies": [
+        "Polícia Militar Ambiental de Mato Grosso",
+        "Sema-MT"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-20",
+      "occurred_at_precision": "reported range 2026-12-19 to 2026-12-20; end day used as reference",
+      "published_at": "2026-12-21",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Juara (referência municipal)",
+        "admin1": "Mato Grosso",
+        "country": "Brazil",
+        "lat": -11.25,
+        "lon": -57.51,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal estatístico de Juara (sede). Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Diário da Serra",
+          "url": "https://diariodaserra.com.br/noticia/pm-ambiental-apreende-432-m-de-madeira-extraida-ilegalmente-em",
+          "published_at": "2026-12-21",
+          "source_type": "news"
+        },
+        {
+          "publisher": "Rádio Tucunaré",
+          "url": "https://radiotucunare.com.br/exploracao-ilegal-de-madeira-foi-alvo-de-operacao-da-policia-ambiental-na-zona-rural-de-juara/",
+          "published_at": "2026-12-22",
+          "source_type": "news"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Operação Amazônia — Juara"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-RR-2026-1218-FLECHA-NOTURNA-VIII",
+      "title": {
+        "pt": "Flecha Noturna VIII inutiliza estruturas de garimpo na TI Yanomami",
+        "en": "Flecha Noturna VIII disables mining infrastructure on Yanomami Indigenous Land",
+        "es": "Flecha Noturna VIII inutiliza infraestructura minera en la Tierra Indígena Yanomami"
+      },
+      "summary": {
+        "pt": "Imprensa que atribui o balanço ao comando da operação registrou uma balsa inutilizada e outras estruturas desativadas em ação de 7 a 18/12. R$ 4,5 milhões é estimativa de impacto, não dinheiro apreendido. O balanço multianual da Catrimani II não é nova ocorrência.",
+        "en": "Media citing the operation command reported one mining barge and other infrastructure disabled on 7–18 December. BRL 4.5 million is an impact estimate, not seized cash. The multi-year Catrimani II tally is not a new event.",
+        "es": "Medios que citan al comando de la operación informaron de una balsa minera y otras estructuras inutilizadas entre el 7 y el 18 de diciembre. Los 4,5 millones de reales son una estimación, no dinero incautado. El balance plurianual de Catrimani II no es un nuevo hecho."
+      },
+      "case_context": {
+        "pt": "[O] Imprensa que atribui o balanço ao comando da operação registrou uma balsa inutilizada e outras estruturas desativadas em ação de 7 a 18/12. R$ 4,5 milhões é estimativa de impacto, não dinheiro apreendido. O balanço multianual da Catrimani II não é nova ocorrência.\nFontes: [O] https://www.folhabv.com.br/cotidiano/acao-contra-garimpo-ilegal-destroi-estruturas-avaliadas-em-r-45-milhoes-em-roraima/ | [O] https://roraima1.com.br/operacao-contra-garimpo-ilegal-causa-prejuizo-de-mais-de-r-45-milhoes-na-terra-yanomami/",
+        "en": "[O] Media citing the operation command reported one mining barge and other infrastructure disabled on 7–18 December. BRL 4.5 million is an impact estimate, not seized cash. The multi-year Catrimani II tally is not a new event.\nSources: [O] https://www.folhabv.com.br/cotidiano/acao-contra-garimpo-ilegal-destroi-estruturas-avaliadas-em-r-45-milhoes-em-roraima/ | [O] https://roraima1.com.br/operacao-contra-garimpo-ilegal-causa-prejuizo-de-mais-de-r-45-milhoes-na-terra-yanomami/",
+        "es": "[O] Medios que citan al comando de la operación informaron de una balsa minera y otras estructuras inutilizadas entre el 7 y el 18 de diciembre. Los 4,5 millones de reales son una estimación, no dinero incautado. El balance plurianual de Catrimani II no es un nuevo hecho.\nFuentes: [O] https://www.folhabv.com.br/cotidiano/acao-contra-garimpo-ilegal-destroi-estruturas-avaliadas-em-r-45-milhoes-em-roraima/ | [O] https://roraima1.com.br/operacao-contra-garimpo-ilegal-causa-prejuizo-de-mais-de-r-45-milhoes-na-terra-yanomami/"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Flecha Noturna VIII — Catrimani II",
+      "agencies": [
+        "Forças Armadas",
+        "Comando Operacional Conjunto Catrimani II"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-18",
+      "occurred_at_precision": "reported range 2026-12-07 to 2026-12-18; end day used as reference",
+      "published_at": "2026-12-26",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Terra Indígena Yanomami, Amajari e Alto Alegre (referência regional: Alto Alegre)",
+        "admin1": "Roraima",
+        "country": "Brazil",
+        "lat": 2.98,
+        "lon": -61.3,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência regional de Alto Alegre já usada na base. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Terra Indígena Yanomami"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Folha BV",
+          "url": "https://www.folhabv.com.br/cotidiano/acao-contra-garimpo-ilegal-destroi-estruturas-avaliadas-em-r-45-milhoes-em-roraima/",
+          "published_at": "2026-12-26",
+          "source_type": "news"
+        },
+        {
+          "publisher": "Roraima 1",
+          "url": "https://roraima1.com.br/operacao-contra-garimpo-ilegal-causa-prejuizo-de-mais-de-r-45-milhoes-na-terra-yanomami/",
+          "published_at": "2026-12-26",
+          "source_type": "news"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Flecha Noturna VIII — Catrimani II"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1217-ANHANGA",
+      "title": {
+        "pt": "Anhangá apura incêndios florestais em três municípios do Amazonas",
+        "en": "Anhangá investigates forest fires in three Amazonas municipalities",
+        "es": "Anhangá investiga incendios forestales en tres municipios de Amazonas"
+      },
+      "summary": {
+        "pt": "Na operação de 17/12, a PF cumpriu buscas e apreendeu dinheiro. A perícia dos incêndios anteriores estimou 4,39 mil hectares de vegetação nativa atingida e indicou possível origem humana. Causa e responsabilidades continuam em apuração.",
+        "en": "On 17 December, Federal Police carried out searches and seized cash. Experts estimated 4,390 hectares of native vegetation affected by the earlier fires and found indications of a human cause. Cause and responsibility remain under investigation.",
+        "es": "El 17 de diciembre, la Policía Federal realizó allanamientos e incautó dinero. El peritaje de los incendios anteriores estimó 4.390 hectáreas de vegetación nativa afectada y detectó indicios de origen humano. La causa y la responsabilidad siguen bajo investigación."
+      },
+      "case_context": {
+        "pt": "[O] Na operação de 17/12, a PF cumpriu buscas e apreendeu dinheiro. A perícia dos incêndios anteriores estimou 4,39 mil hectares de vegetação nativa atingida e indicou possível origem humana. Causa e responsabilidades continuam em apuração.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-para-investigar-incendios-florestais-no-amazonas",
+        "en": "[O] On 17 December, Federal Police carried out searches and seized cash. Experts estimated 4,390 hectares of native vegetation affected by the earlier fires and found indications of a human cause. Cause and responsibility remain under investigation.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-para-investigar-incendios-florestais-no-amazonas",
+        "es": "[O] El 17 de diciembre, la Policía Federal realizó allanamientos e incautó dinero. El peritaje de los incendios anteriores estimó 4.390 hectáreas de vegetación nativa afectada y detectó indicios de origen humano. La causa y la responsabilidad siguen bajo investigación.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-para-investigar-incendios-florestais-no-amazonas"
+      },
+      "primary_crime_type": "OTHER_ENVIRONMENTAL_CRIME",
+      "crime_types": [
+        "OTHER_ENVIRONMENTAL_CRIME"
+      ],
+      "operation_name": "Anhangá",
+      "agencies": [
+        "Polícia Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-17",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-17",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Manaus (ação); incêndios investigados em Iranduba, Careiro e Careiro da Várzea",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -3.119,
+        "lon": -60.022,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência municipal de Manaus já usada na base; localização da ação, não dos incêndios. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-para-investigar-incendios-florestais-no-amazonas",
+          "published_at": "2026-12-17",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Anhangá"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1200-SKYFALL",
+      "title": {
+        "pt": "SkyFall verifica alertas de desmatamento na Flona do Purus",
+        "en": "SkyFall checks deforestation alerts in Purus National Forest",
+        "es": "SkyFall verifica alertas de deforestación en el Bosque Nacional del Purus"
+      },
+      "summary": {
+        "pt": "PF e ICMBio verificaram alertas de desmatamento e informaram a destruição de cerca de 150 plantas de cannabis cultivadas na floresta. Não foi informada a área de desmatamento confirmada nem o dia exato da ação.",
+        "en": "Federal Police and ICMBio checked deforestation alerts and reported destroying about 150 cannabis plants cultivated in the forest. They did not give a verified deforested area or an exact operation day.",
+        "es": "La Policía Federal y el ICMBio verificaron alertas de deforestación e informaron de la destrucción de unas 150 plantas de cannabis cultivadas en el bosque. No informaron la superficie de deforestación verificada ni la fecha exacta."
+      },
+      "case_context": {
+        "pt": "[O] PF e ICMBio verificaram alertas de desmatamento e informaram a destruição de cerca de 150 plantas de cannabis cultivadas na floresta. Não foi informada a área de desmatamento confirmada nem o dia exato da ação.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-icmbio-combatem-desmatamento-e-cultivo-de-maconha-na-floresta-nacional-do-purus-no-amazonas",
+        "en": "[O] Federal Police and ICMBio checked deforestation alerts and reported destroying about 150 cannabis plants cultivated in the forest. They did not give a verified deforested area or an exact operation day.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-icmbio-combatem-desmatamento-e-cultivo-de-maconha-na-floresta-nacional-do-purus-no-amazonas",
+        "es": "[O] La Policía Federal y el ICMBio verificaron alertas de deforestación e informaron de la destrucción de unas 150 plantas de cannabis cultivadas en el bosque. No informaron la superficie de deforestación verificada ni la fecha exacta.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-icmbio-combatem-desmatamento-e-cultivo-de-maconha-na-floresta-nacional-do-purus-no-amazonas"
+      },
+      "primary_crime_type": "OTHER_ENVIRONMENTAL_CRIME",
+      "crime_types": [
+        "OTHER_ENVIRONMENTAL_CRIME"
+      ],
+      "operation_name": "SkyFall",
+      "agencies": [
+        "Polícia Federal",
+        "ICMBio"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": null,
+      "occurred_at_precision": "exact operation day not reported; six-day action reported on 2026-12-17",
+      "published_at": "2026-12-17",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Floresta Nacional do Purus (referência da unidade de conservação)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -8.2649,
+        "lon": -67.673,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "ICMBio SAMGe, referência da UC 0000.00.0121. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Floresta Nacional do Purus"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-icmbio-combatem-desmatamento-e-cultivo-de-maconha-na-floresta-nacional-do-purus-no-amazonas",
+          "published_at": "2026-12-17",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "SkyFall"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1000-UATUMA-AVES-MPAM",
+      "title": {
+        "pt": "MPAM documenta apreensão de cinco aves mantidas sem autorização no Uatumã",
+        "en": "Prosecutor reports recovery of five unlawfully kept birds in São Sebastião do Uatumã",
+        "es": "La Fiscalía documenta el decomiso de cinco aves mantenidas sin autorización en São Sebastião do Uatumã"
+      },
+      "summary": {
+        "pt": "A denúncia relata quatro papagaios e uma arara apreendidos em vistoria. Não aponta venda ou rota. A nota cobre fatos de outubro e novembro sem data individualizada para esta apreensão.",
+        "en": "The filing reports four parrots and one macaw seized during an inspection. It gives no sale or route. The press note covers October and November without dating this seizure.",
+        "es": "La denuncia registra cuatro loros y un guacamayo decomisados en una inspección. No señala venta ni ruta. El boletín cubre octubre y noviembre, sin fechar este decomiso."
+      },
+      "case_context": {
+        "pt": "[O] A denúncia relata quatro papagaios e uma arara apreendidos em vistoria. Não aponta venda ou rota. A nota cobre fatos de outubro e novembro sem data individualizada para esta apreensão.\nFontes: [O] https://www.mpam.mp.br/comunicacao/noticias/em-sao-sebastiao-do-uatuma-mpam-denuncia-suspeitos-por-incendios-florestais-e-outros-crimes-ambientais",
+        "en": "[O] The filing reports four parrots and one macaw seized during an inspection. It gives no sale or route. The press note covers October and November without dating this seizure.\nSources: [O] https://www.mpam.mp.br/comunicacao/noticias/em-sao-sebastiao-do-uatuma-mpam-denuncia-suspeitos-por-incendios-florestais-e-outros-crimes-ambientais",
+        "es": "[O] La denuncia registra cuatro loros y un guacamayo decomisados en una inspección. No señala venta ni ruta. El boletín cubre octubre y noviembre, sin fechar este decomiso.\nFuentes: [O] https://www.mpam.mp.br/comunicacao/noticias/em-sao-sebastiao-do-uatuma-mpam-denuncia-suspeitos-por-incendios-florestais-e-outros-crimes-ambientais"
+      },
+      "primary_crime_type": "WILDLIFE_CRIME",
+      "crime_types": [
+        "WILDLIFE_CRIME"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ministério Público do Amazonas"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": null,
+      "occurred_at_precision": "exact occurrence day not reported; source covers October and November 2026",
+      "published_at": "2026-12-17",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "São Sebastião do Uatumã (referência municipal)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -2.57,
+        "lon": -57.87,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal estatístico 1303957. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Ministério Público do Amazonas",
+          "url": "https://www.mpam.mp.br/comunicacao/noticias/em-sao-sebastiao-do-uatuma-mpam-denuncia-suspeitos-por-incendios-florestais-e-outros-crimes-ambientais",
+          "published_at": "2026-12-17",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-MT-2026-1217-COMODORO-ITAUBA",
+      "title": {
+        "pt": "Polícia apreende madeira sem documentação em Comodoro",
+        "en": "Police seize undocumented timber in Comodoro",
+        "es": "Policía incauta madera sin documentación en Comodoro"
+      },
+      "summary": {
+        "pt": "A Polícia Civil informou uma prisão em flagrante e a apreensão de 12 dúzias de madeira identificada como itaúba, transportadas sem comprovação de procedência. A origem da madeira não foi informada.",
+        "en": "Civil Police reported one arrest and the seizure of 12 dozen pieces described as itaúba, transported without proof of legal origin. The source of the timber was not reported.",
+        "es": "La Policía Civil informó de una detención y la incautación de 12 docenas de piezas descritas como itaúba, transportadas sin comprobación de procedencia. No se informó el origen de la madera."
+      },
+      "case_context": {
+        "pt": "[O] A Polícia Civil informou uma prisão em flagrante e a apreensão de 12 dúzias de madeira identificada como itaúba, transportadas sem comprovação de procedência. A origem da madeira não foi informada.\nFontes: [O] https://www.indea.mt.gov.br/web/sesp/w/pol%C3%ADcia-civil-prende-homem-em-flagrante-por-crime-ambiental-e-apreende-caminh%C3%A3o-carregado-com-madeira",
+        "en": "[O] Civil Police reported one arrest and the seizure of 12 dozen pieces described as itaúba, transported without proof of legal origin. The source of the timber was not reported.\nSources: [O] https://www.indea.mt.gov.br/web/sesp/w/pol%C3%ADcia-civil-prende-homem-em-flagrante-por-crime-ambiental-e-apreende-caminh%C3%A3o-carregado-com-madeira",
+        "es": "[O] La Policía Civil informó de una detención y la incautación de 12 docenas de piezas descritas como itaúba, transportadas sin comprobación de procedencia. No se informó el origen de la madera.\nFuentes: [O] https://www.indea.mt.gov.br/web/sesp/w/pol%C3%ADcia-civil-prende-homem-em-flagrante-por-crime-ambiental-e-apreende-caminh%C3%A3o-carregado-com-madeira"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Polícia Civil de Mato Grosso"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-17",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-18",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Comodoro (referência municipal)",
+        "admin1": "Mato Grosso",
+        "country": "Brazil",
+        "lat": -13.66,
+        "lon": -59.79,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal de Comodoro (sede). Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Civil de Mato Grosso",
+          "url": "https://www.indea.mt.gov.br/web/sesp/w/pol%C3%ADcia-civil-prende-homem-em-flagrante-por-crime-ambiental-e-apreende-caminh%C3%A3o-carregado-com-madeira",
+          "published_at": "2026-12-18",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1216-EIXO-230",
+      "title": {
+        "pt": "Eixo 230 apura violência contra fiscais em ação sobre madeira",
+        "en": "Eixo 230 investigates violence against timber enforcement officers",
+        "es": "Eixo 230 investiga violencia contra inspectores de madera"
+      },
+      "summary": {
+        "pt": "A PF deflagrou a ação para apurar um ataque anterior contra fiscais do Ibama durante fiscalização de transporte de madeira. A nota não traz balanço final das medidas judiciais.",
+        "en": "Federal Police launched the investigation into an earlier attack on Ibama inspectors during timber-transport enforcement. It did not give final results of the court-ordered measures.",
+        "es": "La Policía Federal inició una investigación por un ataque anterior contra inspectores del Ibama durante un control de transporte de madera. No presentó un balance final de las medidas judiciales."
+      },
+      "case_context": {
+        "pt": "[O] A PF deflagrou a ação para apurar um ataque anterior contra fiscais do Ibama durante fiscalização de transporte de madeira. A nota não traz balanço final das medidas judiciais.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-grupo-investigado-por-ataque-a-fiscais-do-ibama-na-transamazonica",
+        "en": "[O] Federal Police launched the investigation into an earlier attack on Ibama inspectors during timber-transport enforcement. It did not give final results of the court-ordered measures.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-grupo-investigado-por-ataque-a-fiscais-do-ibama-na-transamazonica",
+        "es": "[O] La Policía Federal inició una investigación por un ataque anterior contra inspectores del Ibama durante un control de transporte de madera. No presentó un balance final de las medidas judiciales.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-grupo-investigado-por-ataque-a-fiscais-do-ibama-na-transamazonica"
+      },
+      "primary_crime_type": "OTHER_ENVIRONMENTAL_CRIME",
+      "crime_types": [
+        "OTHER_ENVIRONMENTAL_CRIME"
+      ],
+      "operation_name": "Eixo 230",
+      "agencies": [
+        "Polícia Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-16",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-16",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Manicoré e Apuí (referência municipal: Manicoré)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -5.809,
+        "lon": -61.3,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência municipal de Manicoré já usada na base. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-grupo-investigado-por-ataque-a-fiscais-do-ibama-na-transamazonica",
+          "published_at": "2026-12-16",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Eixo 230"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-MT-2026-1216-LEITO-LEGAL-II",
+      "title": {
+        "pt": "Leito Legal investiga garimpo em Guarantã do Norte e Peixoto de Azevedo",
+        "en": "Leito Legal investigates illegal mining in Guarantã do Norte and Peixoto de Azevedo",
+        "es": "Leito Legal investiga minería ilegal en Guarantã do Norte y Peixoto de Azevedo"
+      },
+      "summary": {
+        "pt": "Polícia Civil e Sema documentaram a ação em 16/12. A decisão previa inutilizar três balsas; o comunicado não confirmou o total efetivamente inutilizado.",
+        "en": "Civil Police and the environment department documented the action on 16 December. The order called for disabling three barges; the release did not confirm the number actually disabled.",
+        "es": "La Policía Civil y la autoridad ambiental documentaron la actuación del 16 de diciembre. La orden preveía inutilizar tres balsas; el comunicado no confirmó cuántas fueron inutilizadas."
+      },
+      "case_context": {
+        "pt": "[O] Polícia Civil e Sema documentaram a ação em 16/12. A decisão previa inutilizar três balsas; o comunicado não confirmou o total efetivamente inutilizado.\nFontes: [O] https://www.pjc.mt.gov.br/w/for%C3%A7as-de-seguran%C3%A7a-e-sema-cumprem-ordem-judicial-e-destroem-balsas-utilizadas-por-grupo-criminoso-em-garimpo-ilegal",
+        "en": "[O] Civil Police and the environment department documented the action on 16 December. The order called for disabling three barges; the release did not confirm the number actually disabled.\nSources: [O] https://www.pjc.mt.gov.br/w/for%C3%A7as-de-seguran%C3%A7a-e-sema-cumprem-ordem-judicial-e-destroem-balsas-utilizadas-por-grupo-criminoso-em-garimpo-ilegal",
+        "es": "[O] La Policía Civil y la autoridad ambiental documentaron la actuación del 16 de diciembre. La orden preveía inutilizar tres balsas; el comunicado no confirmó cuántas fueron inutilizadas.\nFuentes: [O] https://www.pjc.mt.gov.br/w/for%C3%A7as-de-seguran%C3%A7a-e-sema-cumprem-ordem-judicial-e-destroem-balsas-utilizadas-por-grupo-criminoso-em-garimpo-ilegal"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Leito Legal — segunda fase",
+      "agencies": [
+        "Polícia Civil de Mato Grosso",
+        "Sema-MT",
+        "Polícia Militar de Mato Grosso",
+        "Corpo de Bombeiros"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-16",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-16",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Guarantã do Norte e Peixoto de Azevedo (referência municipal: Guarantã do Norte)",
+        "admin1": "Mato Grosso",
+        "country": "Brazil",
+        "lat": -9.46,
+        "lon": -54.9,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal 5104104 (sede de Guarantã do Norte). Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Civil de Mato Grosso",
+          "url": "https://www.pjc.mt.gov.br/w/for%C3%A7as-de-seguran%C3%A7a-e-sema-cumprem-ordem-judicial-e-destroem-balsas-utilizadas-por-grupo-criminoso-em-garimpo-ilegal",
+          "published_at": "2026-12-16",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Leito Legal — segunda fase"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1216-UATUMA-MADEIRA",
+      "title": {
+        "pt": "PM registra flagrante por corte de madeira no Uatumã",
+        "en": "Police report a timber-cutting arrest in São Sebastião do Uatumã",
+        "es": "La Policía Militar informa de una detención por corte de madera en São Sebastião do Uatumã"
+      },
+      "summary": {
+        "pt": "A PMAM afirmou que encontrou madeira cortada e prendeu uma pessoa que não apresentou autorização. Não informou espécie nem volume.",
+        "en": "Military Police reported finding cut timber and arresting a person who did not present a permit. It gave no species or volume.",
+        "es": "La Policía Militar informó que halló madera cortada y detuvo a una persona que no presentó autorización. No informó especie ni volumen."
+      },
+      "case_context": {
+        "pt": "[O] A PMAM afirmou que encontrou madeira cortada e prendeu uma pessoa que não apresentou autorização. Não informou espécie nem volume.\nFontes: [O] https://www.pm.am.gov.br/portal/noticia/pmam_prende_homem_por_cri-21749",
+        "en": "[O] Military Police reported finding cut timber and arresting a person who did not present a permit. It gave no species or volume.\nSources: [O] https://www.pm.am.gov.br/portal/noticia/pmam_prende_homem_por_cri-21749",
+        "es": "[O] La Policía Militar informó que halló madera cortada y detuvo a una persona que no presentó autorización. No informó especie ni volumen.\nFuentes: [O] https://www.pm.am.gov.br/portal/noticia/pmam_prende_homem_por_cri-21749"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Polícia Militar do Amazonas"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-16",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-17",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "São Sebastião do Uatumã (referência municipal)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -2.57,
+        "lon": -57.87,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal estatístico 1303957. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Militar do Amazonas",
+          "url": "https://www.pm.am.gov.br/portal/noticia/pmam_prende_homem_por_cri-21749",
+          "published_at": "2026-12-17",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-MA-2026-1214-OTEFIS-PACA-CAMBACICA",
+      "title": {
+        "pt": "PRF resgata paca e cambacica em São Luís",
+        "en": "Federal Highway Police rescue a paca and a bananaquit in São Luís",
+        "es": "Policía de Carreteras rescata una paca y una reinita común en São Luís"
+      },
+      "summary": {
+        "pt": "Um filhote de paca e uma cambacica que estavam em transporte irregular foram encaminhados ao Cetas. A ocorrência é distinta da paca morta encontrada em 16/12; o balanço não informa o local da segunda apreensão.",
+        "en": "A young paca and a bananaquit in irregular transport were sent to a wildlife triage centre. This is distinct from the dead paca found on 16 December, whose seizure location was not stated.",
+        "es": "Una cría de paca y una reinita común en transporte irregular fueron entregadas a un centro de atención de fauna. Es un hecho distinto de la paca muerta hallada el 16 de diciembre, cuyo lugar de incautación no se informó."
+      },
+      "case_context": {
+        "pt": "[O] Um filhote de paca e uma cambacica que estavam em transporte irregular foram encaminhados ao Cetas. A ocorrência é distinta da paca morta encontrada em 16/12; o balanço não informa o local da segunda apreensão.\nFontes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao",
+        "en": "[O] A young paca and a bananaquit in irregular transport were sent to a wildlife triage centre. This is distinct from the dead paca found on 16 December, whose seizure location was not stated.\nSources: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao",
+        "es": "[O] Una cría de paca y una reinita común en transporte irregular fueron entregadas a un centro de atención de fauna. Es un hecho distinto de la paca muerta hallada el 16 de diciembre, cuyo lugar de incautación no se informó.\nFuentes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao"
+      },
+      "primary_crime_type": "WILDLIFE_CRIME",
+      "crime_types": [
+        "WILDLIFE_CRIME"
+      ],
+      "operation_name": "OTEFIS",
+      "agencies": [
+        "Polícia Rodoviária Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-14",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-18",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "São Luís (referência municipal)",
+        "admin1": "Maranhão",
+        "country": "Brazil",
+        "lat": -2.53,
+        "lon": -44.3,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, referência municipal 2111300; São Luís figura na relação de municípios da Amazônia Legal. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao",
+          "published_at": "2026-12-18",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "OTEFIS"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-2026-1211-SANTAREM-PETRECHOS-QUELONIOS",
+      "title": {
+        "pt": "Fiscalização recolhe petrechos de captura ilegal de quelônios em Santarém",
+        "en": "Inspectors seize gear used for illegal turtle capture in Santarém",
+        "es": "Fiscalización incauta aparejos de captura ilegal de quelonios en Santarém"
+      },
+      "summary": {
+        "pt": "A Semma recolheu cinco espinhéis apontados como usados para captura ilegal de quelônios. Não houve apreensão de animais informada.",
+        "en": "The environment department seized five longlines reported to be used for illegal turtle capture. It did not report seizing any animals.",
+        "es": "La autoridad ambiental incautó cinco palangres señalados por su uso para capturar ilegalmente quelonios. No informó de incautación de animales."
+      },
+      "case_context": {
+        "pt": "[O] A Semma recolheu cinco espinhéis apontados como usados para captura ilegal de quelônios. Não houve apreensão de animais informada.\nFontes: [O] https://santarem.pa.gov.br/noticias/meio-ambiente/operacao-de-fiscalizacao-reforca-protecao-das-especies-durante-o-defeso-em-santarem-ub1dpz",
+        "en": "[O] The environment department seized five longlines reported to be used for illegal turtle capture. It did not report seizing any animals.\nSources: [O] https://santarem.pa.gov.br/noticias/meio-ambiente/operacao-de-fiscalizacao-reforca-protecao-das-especies-durante-o-defeso-em-santarem-ub1dpz",
+        "es": "[O] La autoridad ambiental incautó cinco palangres señalados por su uso para capturar ilegalmente quelonios. No informó de incautación de animales.\nFuentes: [O] https://santarem.pa.gov.br/noticias/meio-ambiente/operacao-de-fiscalizacao-reforca-protecao-das-especies-durante-o-defeso-em-santarem-ub1dpz"
+      },
+      "primary_crime_type": "ILLEGAL_HUNTING",
+      "crime_types": [
+        "ILLEGAL_HUNTING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Secretaria Municipal de Meio Ambiente de Santarém"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-11",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-16",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Santarém (referência municipal)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -2.438,
+        "lon": -54.699,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência municipal de Santarém já usada na base. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Prefeitura de Santarém",
+          "url": "https://santarem.pa.gov.br/noticias/meio-ambiente/operacao-de-fiscalizacao-reforca-protecao-das-especies-durante-o-defeso-em-santarem-ub1dpz",
+          "published_at": "2026-12-16",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1210-MANAUS-AXOLOTE-AMOSTRAS",
+      "title": {
+        "pt": "Receita apreende axolote vivo e amostras de peixe em Manaus",
+        "en": "Customs seizes a live axolotl and fish samples in Manaus",
+        "es": "Aduanas incauta un ajolote vivo y muestras de peces en Manaus"
+      },
+      "summary": {
+        "pt": "O balanço relata um axolote vivo e centenas de microtubos com peles de peixe. Não informa origem, destino nem se esse material estava na mesma remessa. O encaminhamento ao Ibama foi anunciado, não confirmado.",
+        "en": "The account records one live axolotl and hundreds of tubes containing fish skins. It gives no origin or destination and does not say whether these were in the same parcel. Referral to Ibama was announced, not confirmed.",
+        "es": "El balance registra un ajolote vivo y cientos de microtubos con pieles de peces. No detalla origen, destino ni si estaban en el mismo envío. Se anunció su traslado al Ibama, sin confirmación."
+      },
+      "case_context": {
+        "pt": "[O] O balanço relata um axolote vivo e centenas de microtubos com peles de peixe. Não informa origem, destino nem se esse material estava na mesma remessa. O encaminhamento ao Ibama foi anunciado, não confirmado.\nFontes: [O] https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/",
+        "en": "[O] The account records one live axolotl and hundreds of tubes containing fish skins. It gives no origin or destination and does not say whether these were in the same parcel. Referral to Ibama was announced, not confirmed.\nSources: [O] https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/",
+        "es": "[O] El balance registra un ajolote vivo y cientos de microtubos con pieles de peces. No detalla origen, destino ni si estaban en el mismo envío. Se anunció su traslado al Ibama, sin confirmación.\nFuentes: [O] https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/"
+      },
+      "primary_crime_type": "WILDLIFE_CRIME",
+      "crime_types": [
+        "WILDLIFE_CRIME"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Receita Federal",
+        "Correios"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-10",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-15",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Manaus, Amazonas (referência municipal)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -3.119,
+        "lon": -60.022,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência municipal de Manaus já usada na base. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/",
+          "published_at": "2026-12-15",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1210-MANAUS-PSYLLIPSOCIDAE",
+      "title": {
+        "pt": "Receita intercepta remessa irregular de inseto em Manaus",
+        "en": "Customs intercepts an irregular insect parcel in Manaus",
+        "es": "Aduanas intercepta un envío irregular con un insecto en Manaus"
+      },
+      "summary": {
+        "pt": "Em encomenda distinta, a Receita identificou um exemplar da família Psyllipsocidae. A remessa foi descrita como transnacional, sem países ou rota identificados.",
+        "en": "In a separate parcel, customs identified one Psyllipsocidae specimen. It described the shipment as international without naming countries or a route.",
+        "es": "En un envío separado, Aduanas identificó un ejemplar de la familia Psyllipsocidae. Calificó el envío de internacional sin identificar países ni una ruta."
+      },
+      "case_context": {
+        "pt": "[O] Em encomenda distinta, a Receita identificou um exemplar da família Psyllipsocidae. A remessa foi descrita como transnacional, sem países ou rota identificados.\nFontes: [O] https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/",
+        "en": "[O] In a separate parcel, customs identified one Psyllipsocidae specimen. It described the shipment as international without naming countries or a route.\nSources: [O] https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/",
+        "es": "[O] En un envío separado, Aduanas identificó un ejemplar de la familia Psyllipsocidae. Calificó el envío de internacional sin identificar países ni una ruta.\nFuentes: [O] https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/"
+      },
+      "primary_crime_type": "WILDLIFE_CRIME",
+      "crime_types": [
+        "WILDLIFE_CRIME"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Receita Federal",
+        "Correios"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-10",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-15",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Manaus, Amazonas (referência municipal)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -3.119,
+        "lon": -60.022,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência municipal de Manaus já usada na base. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": true,
+      "sources": [
+        {
+          "publisher": "Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas/",
+          "published_at": "2026-12-15",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AP-2026-1209-LARANJAL-DO-JARI",
+      "title": {
+        "pt": "Ibama inutiliza dez escavadeiras em ação no Jari",
+        "en": "Ibama disables ten excavators in Jari enforcement action",
+        "es": "El Ibama inutiliza diez excavadoras en una intervención en Jari"
+      },
+      "summary": {
+        "pt": "A operação começou em 9/12; o Ibama informou dez escavadeiras inutilizadas nos três primeiros dias. As cerca de 100 mencionadas no balanço são o acumulado anual na divisa, não o resultado desta ação.",
+        "en": "The operation began on 9 December. Ibama reported ten excavators disabled in its first three days. The roughly 100 in the release are a year-to-date border total, not this operation’s tally.",
+        "es": "La operación comenzó el 9 de diciembre. El Ibama informó de diez excavadoras inutilizadas en los primeros tres días. Las cerca de 100 del boletín son un total anual de la zona fronteriza, no de esta acción."
+      },
+      "case_context": {
+        "pt": "[O] A operação começou em 9/12; o Ibama informou dez escavadeiras inutilizadas nos três primeiros dias. As cerca de 100 mencionadas no balanço são o acumulado anual na divisa, não o resultado desta ação.\nFontes: [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-inutiliza-100-escavadeiras-usadas-em-garimpo-ilegal-na-divisa-do-amapa-com-o-para",
+        "en": "[O] The operation began on 9 December. Ibama reported ten excavators disabled in its first three days. The roughly 100 in the release are a year-to-date border total, not this operation’s tally.\nSources: [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-inutiliza-100-escavadeiras-usadas-em-garimpo-ilegal-na-divisa-do-amapa-com-o-para",
+        "es": "[O] La operación comenzó el 9 de diciembre. El Ibama informó de diez excavadoras inutilizadas en los primeros tres días. Las cerca de 100 del boletín son un total anual de la zona fronteriza, no de esta acción.\nFuentes: [O] https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-inutiliza-100-escavadeiras-usadas-em-garimpo-ilegal-na-divisa-do-amapa-com-o-para"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Fiscalização contra garimpo no Jari",
+      "agencies": [
+        "Ibama",
+        "Polícia Civil de Goiás"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-09",
+      "occurred_at_precision": "confirmed start day; tally covers the first three days; no final result reported",
+      "published_at": "2026-12-14",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Região de Laranjal do Jari, divisa AP–PA (referência municipal)",
+        "admin1": "Amapá / Pará",
+        "country": "Brazil",
+        "lat": -0.84,
+        "lon": -52.52,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal 1600279 (sede de Laranjal do Jari). Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Ibama",
+          "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-inutiliza-100-escavadeiras-usadas-em-garimpo-ilegal-na-divisa-do-amapa-com-o-para",
+          "published_at": "2026-12-14",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Fiscalização contra garimpo no Jari"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-2026-1208-PYROS-II-MOJUI-FAUNA",
+      "title": {
+        "pt": "Pyros II apreende restos de fauna em Mojuí dos Campos",
+        "en": "Pyros II seizes wildlife remains in Mojuí dos Campos",
+        "es": "Pyros II incauta restos de fauna en Mojuí dos Campos"
+      },
+      "summary": {
+        "pt": "Foram recolhidos restos de animais silvestres, entre eles um catitu e uma ave não identificada no comunicado. Não há evidência de comércio ou de rota.",
+        "en": "Officers seized wild-animal remains, including a collared peccary and a bird not identified in the release. No evidence of trade or a route was reported.",
+        "es": "Se incautaron restos de animales silvestres, entre ellos un pecarí de collar y un ave no identificada en el comunicado. No se documentó comercio ni una ruta."
+      },
+      "case_context": {
+        "pt": "[O] Foram recolhidos restos de animais silvestres, entre eles um catitu e uma ave não identificada no comunicado. Não há evidência de comércio ou de rota.\nFontes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para",
+        "en": "[O] Officers seized wild-animal remains, including a collared peccary and a bird not identified in the release. No evidence of trade or a route was reported.\nSources: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para",
+        "es": "[O] Se incautaron restos de animales silvestres, entre ellos un pecarí de collar y un ave no identificada en el comunicado. No se documentó comercio ni una ruta.\nFuentes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para"
+      },
+      "primary_crime_type": "ILLEGAL_HUNTING",
+      "crime_types": [
+        "ILLEGAL_HUNTING"
+      ],
+      "operation_name": "Pyros II — Mojuí dos Campos",
+      "agencies": [
+        "Ibama",
+        "Polícia Rodoviária Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-08",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-21",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Mojuí dos Campos (referência municipal)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -2.6847,
+        "lon": -54.6431,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "FAPESPA, Perfil Econômico de Mojuí dos Campos, p. 11; referência municipal. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/operacao-pyros-ii-resulta-em-mais-de-r-21-milhoes-em-multas-ambientais-no-para",
+          "published_at": "2026-12-21",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Pyros II — Mojuí dos Campos"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-PA-2026-1203-MERGULHAO-CAXIUANA",
+      "title": {
+        "pt": "Mergulhão apreende madeira retirada da Flona de Caxiuanã",
+        "en": "Mergulhão seizes timber taken from Caxiuanã National Forest",
+        "es": "Mergulhão incauta madera extraída del Bosque Nacional de Caxiuanã"
+      },
+      "summary": {
+        "pt": "Entre 21/11 e 3/12, ICMBio e PF apreenderam cerca de seis mil tarugos de acapu e três embarcações. Outros 156 m³ de madeira serrada foram inutilizados, sem somar as duas medidas. As multas somaram R$ 3.858.600.",
+        "en": "Between 21 November and 3 December, ICMBio and Federal Police seized about 6,000 acapu pieces and three vessels. Separately, 156 m³ of sawn timber was disabled; the different measures are not added. Fines totalled BRL 3,858,600.",
+        "es": "Entre el 21 de noviembre y el 3 de diciembre, ICMBio y la Policía Federal incautaron unas 6.000 piezas de acapu y tres embarcaciones. Por separado, inutilizaron 156 m³ de madera aserrada. Las multas sumaron 3.858.600 reales."
+      },
+      "case_context": {
+        "pt": "[O] Entre 21/11 e 3/12, ICMBio e PF apreenderam cerca de seis mil tarugos de acapu e três embarcações. Outros 156 m³ de madeira serrada foram inutilizados, sem somar as duas medidas. As multas somaram R$ 3.858.600.\nFontes: [O] https://www.gov.br/icmbio/pt-br/assuntos/noticias/operacao-do-icmbio-aplica-r-3-8-milhoes-em-multas-por-extracao-ilegal-de-madeira-na-flona-de-caxiuana-pa/",
+        "en": "[O] Between 21 November and 3 December, ICMBio and Federal Police seized about 6,000 acapu pieces and three vessels. Separately, 156 m³ of sawn timber was disabled; the different measures are not added. Fines totalled BRL 3,858,600.\nSources: [O] https://www.gov.br/icmbio/pt-br/assuntos/noticias/operacao-do-icmbio-aplica-r-3-8-milhoes-em-multas-por-extracao-ilegal-de-madeira-na-flona-de-caxiuana-pa/",
+        "es": "[O] Entre el 21 de noviembre y el 3 de diciembre, ICMBio y la Policía Federal incautaron unas 6.000 piezas de acapu y tres embarcaciones. Por separado, inutilizaron 156 m³ de madera aserrada. Las multas sumaron 3.858.600 reales.\nFuentes: [O] https://www.gov.br/icmbio/pt-br/assuntos/noticias/operacao-do-icmbio-aplica-r-3-8-milhoes-em-multas-por-extracao-ilegal-de-madeira-na-flona-de-caxiuana-pa/"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": "Mergulhão",
+      "agencies": [
+        "ICMBio",
+        "Polícia Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-03",
+      "occurred_at_precision": "verified range 2026-11-21 to 2026-12-03; end day used as reference",
+      "published_at": "2026-12-21",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Floresta Nacional de Caxiuanã (referência da unidade de conservação)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -1.9579,
+        "lon": -51.6764,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "ICMBio SAMGe, referência da unidade de conservação 0000.00.0089. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Floresta Nacional de Caxiuanã"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "ICMBio",
+          "url": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/operacao-do-icmbio-aplica-r-3-8-milhoes-em-multas-por-extracao-ilegal-de-madeira-na-flona-de-caxiuana-pa/",
+          "published_at": "2026-12-21",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Mergulhão"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "BR-AM-2026-1201-TARUMA-ACU",
+      "title": {
+        "pt": "Polícia cumpre mandados em investigação sobre ocupação irregular em Tarumã-Açu",
+        "en": "Police execute warrants in a land-occupation investigation in Tarumã-Açu",
+        "es": "Policía ejecuta órdenes en una investigación por ocupación irregular en Tarumã-Açu"
+      },
+      "summary": {
+        "pt": "A Secom comunicou o cumprimento de um mandado de prisão preventiva e um de busca em 1/12. As suspeitas de ocupação irregular de terras e áreas protegidas continuam sob investigação.",
+        "en": "The federal communications office reported the execution of one preventive arrest warrant and one search warrant on 1 December. Suspected irregular occupation of land and protected areas remains under investigation.",
+        "es": "La Secretaría de Comunicación informó del cumplimiento de una orden de prisión preventiva y una de allanamiento el 1 de diciembre. La presunta ocupación irregular de tierras y áreas protegidas sigue bajo investigación."
+      },
+      "case_context": {
+        "pt": "[O] A Secom comunicou o cumprimento de um mandado de prisão preventiva e um de busca em 1/12. As suspeitas de ocupação irregular de terras e áreas protegidas continuam sob investigação.\nFontes: [O] https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/atuacao-integrada-da-forca-nacional-e-da-policia-civil-do-amazonas-cumpre-mandados-contra-grupo-investigado-por-crimes-ambientais/",
+        "en": "[O] The federal communications office reported the execution of one preventive arrest warrant and one search warrant on 1 December. Suspected irregular occupation of land and protected areas remains under investigation.\nSources: [O] https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/atuacao-integrada-da-forca-nacional-e-da-policia-civil-do-amazonas-cumpre-mandados-contra-grupo-investigado-por-crimes-ambientais/",
+        "es": "[O] La Secretaría de Comunicación informó del cumplimiento de una orden de prisión preventiva y una de allanamiento el 1 de diciembre. La presunta ocupación irregular de tierras y áreas protegidas sigue bajo investigación.\nFuentes: [O] https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/atuacao-integrada-da-forca-nacional-e-da-policia-civil-do-amazonas-cumpre-mandados-contra-grupo-investigado-por-crimes-ambientais/"
+      },
+      "primary_crime_type": "LAND_GRABBING",
+      "crime_types": [
+        "LAND_GRABBING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Polícia Civil do Amazonas",
+        "Força Nacional de Segurança Pública"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-01",
+      "occurred_at_precision": "day verified; clock time unknown",
+      "published_at": "2026-12-21",
+      "added_at": "2026-12-28T17:59:26.765Z",
+      "updated_at": "2026-12-28T17:59:26.765Z",
+      "backfill": true,
+      "location": {
+        "name": "Tarumã-Açu, Manaus (referência municipal)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -3.119,
+        "lon": -60.022,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência municipal de Manaus já usada na base. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/atuacao-integrada-da-forca-nacional-e-da-policia-civil-do-amazonas-cumpre-mandados-contra-grupo-investigado-por-crimes-ambientais/",
+          "published_at": "2026-12-21",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [],
+      "evidence_notes": ""
+    },
     {
       "id": "BR-PA-2026-1211-BAIXO-TAPAJOS-ALTER-DO-CHAO",
       "title": {

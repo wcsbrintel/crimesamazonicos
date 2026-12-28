@@ -1,8 +1,78 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-28T18:04:05.470Z",
+  "generated_at": "2026-12-28T18:29:55.572Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "BR-MA-2026-1216-OTEFIS-PACA",
+      "title": {
+        "pt": "PRF encontra paca morta em transporte rodoviário em São Luís",
+        "en": "Federal Highway Police find dead paca in road transport in São Luís",
+        "es": "Policía de Carreteras encuentra una paca muerta en transporte por carretera en São Luís"
+      },
+      "summary": {
+        "pt": "A PRF encontrou uma paca (Cuniculus paca) já morta em um veículo na BR-135, em São Luís. O condutor foi encaminhado à Polícia Civil para apuração; alegou aquisição em Pedro do Rosário, sem confirmação independente da origem. A nota cita, em tese, o art. 29-A da Lei 9.605/1998. Não informa destino ou desfecho judicial.",
+        "en": "Federal Highway Police found one already dead paca (Cuniculus paca) in a vehicle on BR-135 in São Luís. The driver was referred to the Civil Police for investigation and claimed to have acquired the animal in Pedro do Rosário; its origin was not independently verified. The notice cited Article 29-A of Law 9,605/1998 as a possible legal classification. Destination and judicial outcome were not reported.",
+        "es": "La Policía de Carreteras encontró una paca (Cuniculus paca) ya muerta en un vehículo en la BR-135, en São Luís. El conductor fue remitido a la Policía Civil para investigación y declaró haber adquirido el animal en Pedro do Rosário, sin confirmación independiente del origen. La nota citó, en principio, el art. 29-A de la Ley 9.605/1998. No informó destino ni resultado judicial."
+      },
+      "case_context": {
+        "pt": "[O] A PRF encontrou uma paca (Cuniculus paca) já morta em um veículo na BR-135, em São Luís. O condutor foi encaminhado à Polícia Civil para apuração; alegou aquisição em Pedro do Rosário, sem confirmação independente da origem. A nota cita, em tese, o art. 29-A da Lei 9.605/1998. Não informa destino ou desfecho judicial.\nFontes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/prf-encontra-paca-sem-vida-em-veiculo-na-br-135-em-sao-luis-ma [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao",
+        "en": "[O] Federal Highway Police found one already dead paca (Cuniculus paca) in a vehicle on BR-135 in São Luís. The driver was referred to the Civil Police for investigation and claimed to have acquired the animal in Pedro do Rosário; its origin was not independently verified. The notice cited Article 29-A of Law 9,605/1998 as a possible legal classification. Destination and judicial outcome were not reported.\nSources: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/prf-encontra-paca-sem-vida-em-veiculo-na-br-135-em-sao-luis-ma [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao",
+        "es": "[O] La Policía de Carreteras encontró una paca (Cuniculus paca) ya muerta en un vehículo en la BR-135, en São Luís. El conductor fue remitido a la Policía Civil para investigación y declaró haber adquirido el animal en Pedro do Rosário, sin confirmación independiente del origen. La nota citó, en principio, el art. 29-A de la Ley 9.605/1998. No informó destino ni resultado judicial.\nFuentes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/prf-encontra-paca-sem-vida-em-veiculo-na-br-135-em-sao-luis-ma [O] https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao"
+      },
+      "primary_crime_type": "WILDLIFE_CRIME",
+      "crime_types": [
+        "WILDLIFE_CRIME"
+      ],
+      "operation_name": "OTEFIS",
+      "agencies": [
+        "Polícia Rodoviária Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "The documented action or administrative measure does not establish guilt.",
+      "occurred_at": "2026-12-16",
+      "occurred_at_precision": "day verified",
+      "published_at": "2026-12-16",
+      "added_at": "2026-12-28T18:29:55.572Z",
+      "updated_at": "2026-12-28T18:29:55.572Z",
+      "backfill": true,
+      "location": {
+        "name": "São Luís (referência municipal)",
+        "admin1": "Maranhão",
+        "country": "Brazil",
+        "lat": -2.53,
+        "lon": -44.3,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, referência municipal 2111300; São Luís figura na relação de municípios da Amazônia Legal. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/prf-encontra-paca-sem-vida-em-veiculo-na-br-135-em-sao-luis-ma",
+          "published_at": "2026-12-16",
+          "source_type": "official"
+        },
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/maranhao/2026/dezembro/alimentos-em-condicoes-sanitarias-inadequadas-medicamentos-irregulares-e-200-mil-cigarros-contrabandeados-estao-entre-as-apreensoes-da-operacao-otefis-no-maranhao",
+          "published_at": "2026-12-18",
+          "source_type": "official"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "OTEFIS",
+        "Cuniculus paca",
+        "BR-135"
+      ],
+      "evidence_notes": "Distinct from the live paca and bananaquit on 14 December. The PRF's dedicated release confirms São Luís. Pedro do Rosário is declared acquisition location only, not verified origin or a confirmed route. Referral to police does not establish arrest, charge or conviction."
+    },
     {
       "id": "PE-MDD-2026-1224-AGUAJAL",
       "title": {

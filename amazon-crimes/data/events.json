@@ -1,8 +1,592 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-28T17:59:26.765Z",
+  "generated_at": "2026-12-28T18:04:05.470Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "PE-MDD-2026-1224-AGUAJAL",
+      "title": {
+        "pt": "Interdição de garimpo no setor Aguajal",
+        "en": "Illegal mining interdiction in Aguajal",
+        "es": "Interdicción de minería ilegal en el sector Aguajal"
+      },
+      "summary": {
+        "pt": "Em 24 de dezembro, Ministério Público, Exército e Polícia Nacional inutilizaram oito balsas-dragas e seis acampamentos, entre outras estruturas de garimpo. Os S/ 27.827.130 são a avaliação dos bens inutilizados pela promotoria, não dinheiro apreendido.",
+        "en": "On December 24, the public prosecutor's office, army and national police disabled eight dredge rafts and six camps, among other mining assets. The prosecutor's PEN 27,827,130 figure is an estimate of affected assets, not cash seized.",
+        "es": "El 24 de diciembre, el Ministerio Público, el Ejército y la Policía Nacional inutilizaron ocho balsas draga y seis campamentos, entre otros bienes. Los S/ 27.827.130 son la valoración fiscal de bienes inutilizados, no efectivo incautado."
+      },
+      "case_context": {
+        "pt": "[O] Em 24 de dezembro, Ministério Público, Exército e Polícia Nacional inutilizaram oito balsas-dragas e seis acampamentos, entre outras estruturas de garimpo. Os S/ 27.827.130 são a avaliação dos bens inutilizados pela promotoria, não dinheiro apreendido.\nFontes: [O] https://andina.pe/agencia/noticia-fiscalia-participa-operativo-interdiccion-contra-mineria-ilegal-madre-dios-1105077.aspx | [O] https://larepublica.pe/politica/2026/12/25/madre-de-dios-mafias-del-oro-ven-sus-finanzas-debilitadas-tras-contundente-golpe-a-la-mineria-ilegal-mineria-ilegal-hnews-387200",
+        "en": "[O] On December 24, the public prosecutor's office, army and national police disabled eight dredge rafts and six camps, among other mining assets. The prosecutor's PEN 27,827,130 figure is an estimate of affected assets, not cash seized.\nSources: [O] https://andina.pe/agencia/noticia-fiscalia-participa-operativo-interdiccion-contra-mineria-ilegal-madre-dios-1105077.aspx | [O] https://larepublica.pe/politica/2026/12/25/madre-de-dios-mafias-del-oro-ven-sus-finanzas-debilitadas-tras-contundente-golpe-a-la-mineria-ilegal-mineria-ilegal-hnews-387200",
+        "es": "[O] El 24 de diciembre, el Ministerio Público, el Ejército y la Policía Nacional inutilizaron ocho balsas draga y seis campamentos, entre otros bienes. Los S/ 27.827.130 son la valoración fiscal de bienes inutilizados, no efectivo incautado.\nFuentes: [O] https://andina.pe/agencia/noticia-fiscalia-participa-operativo-interdiccion-contra-mineria-ilegal-madre-dios-1105077.aspx | [O] https://larepublica.pe/politica/2026/12/25/madre-de-dios-mafias-del-oro-ven-sus-finanzas-debilitadas-tras-contundente-golpe-a-la-mineria-ilegal-mineria-ilegal-hnews-387200"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ministerio Público del Perú",
+        "Ejército del Perú",
+        "Policía Nacional del Perú"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": "2026-12-24",
+      "occurred_at_precision": "day",
+      "published_at": "2026-12-25",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "Setor Aguajal, Madre de Dios (referência distrital de Inambari)",
+        "admin1": "Madre de Dios",
+        "country": "Peru",
+        "lat": -12.9767,
+        "lon": -69.9388,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência distrital de Inambari já adotada no Observatório, não coordenadas da ação."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Agencia Andina",
+          "url": "https://andina.pe/agencia/noticia-fiscalia-participa-operativo-interdiccion-contra-mineria-ilegal-madre-dios-1105077.aspx",
+          "published_at": "2026-12-25",
+          "source_type": "official",
+          "language": "es"
+        },
+        {
+          "publisher": "La República",
+          "url": "https://larepublica.pe/politica/2026/12/25/madre-de-dios-mafias-del-oro-ven-sus-finanzas-debilitadas-tras-contundente-golpe-a-la-mineria-ilegal-mineria-ilegal-hnews-387200",
+          "published_at": "2026-12-25",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Aguajal",
+        "La Pampa"
+      ],
+      "evidence_notes": "Separate from the October Aguajal record and the December 20 and 21 actions."
+    },
+    {
+      "id": "PE-MDD-2026-1221-INAMBARI-MADRE-DE-DIOS",
+      "title": {
+        "pt": "Interdição de garimpo nos rios Inambari e Madre de Dios",
+        "en": "Illegal mining interdiction on the Inambari and Madre de Dios rivers",
+        "es": "Interdicción de minería ilegal en los ríos Inambari y Madre de Dios"
+      },
+      "summary": {
+        "pt": "Balanço de 21 de dezembro informa a destruição de 25 balsas de garimpo e 46 acampamentos. As fontes divergem sobre a abrangência: uma destaca Las Hormigas e outra atribui o balanço a cinco setores. O total não pode ser repartido por localidade.",
+        "en": "The December 21 operation was reported to have destroyed 25 mining rafts and 46 camps. One source highlights Las Hormigas and another attributes the results to five sectors. The total cannot be allocated by site.",
+        "es": "El balance del 21 de diciembre informa la destrucción de 25 balsas mineras y 46 campamentos. Una fuente destaca Las Hormigas y otra atribuye el balance a cinco sectores. No es posible desglosar el total por localidad."
+      },
+      "case_context": {
+        "pt": "[O] Balanço de 21 de dezembro informa a destruição de 25 balsas de garimpo e 46 acampamentos. As fontes divergem sobre a abrangência: uma destaca Las Hormigas e outra atribui o balanço a cinco setores. O total não pode ser repartido por localidade.\nFontes: [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452 | [O] https://trome.com/actualidad/nacional/madre-de-dios-golpe-a-los-mineros-ilegales-en-la-amazonia-destruyen-46-campamentos-25-balsas-y-miles-de-galones-de-combustible-fotos-video-noticia/",
+        "en": "[O] The December 21 operation was reported to have destroyed 25 mining rafts and 46 camps. One source highlights Las Hormigas and another attributes the results to five sectors. The total cannot be allocated by site.\nSources: [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452 | [O] https://trome.com/actualidad/nacional/madre-de-dios-golpe-a-los-mineros-ilegales-en-la-amazonia-destruyen-46-campamentos-25-balsas-y-miles-de-galones-de-combustible-fotos-video-noticia/",
+        "es": "[O] El balance del 21 de diciembre informa la destrucción de 25 balsas mineras y 46 campamentos. Una fuente destaca Las Hormigas y otra atribuye el balance a cinco sectores. No es posible desglosar el total por localidad.\nFuentes: [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452 | [O] https://trome.com/actualidad/nacional/madre-de-dios-golpe-a-los-mineros-ilegales-en-la-amazonia-destruyen-46-campamentos-25-balsas-y-miles-de-galones-de-combustible-fotos-video-noticia/"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ministerio Público del Perú",
+        "Fuerzas Armadas del Perú"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "HIGH",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": "2026-12-21",
+      "occurred_at_precision": "day",
+      "published_at": "2026-12-22",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "Rios Inambari e Madre de Dios (referência distrital de Inambari)",
+        "admin1": "Madre de Dios",
+        "country": "Peru",
+        "lat": -12.9767,
+        "lon": -69.9388,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência distrital de Inambari já adotada no Observatório, não coordenadas da ação."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "La República",
+          "url": "https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452",
+          "published_at": "2026-12-22",
+          "source_type": "news",
+          "language": "es"
+        },
+        {
+          "publisher": "Trome",
+          "url": "https://trome.com/actualidad/nacional/madre-de-dios-golpe-a-los-mineros-ilegales-en-la-amazonia-destruyen-46-campamentos-25-balsas-y-miles-de-galones-de-combustible-fotos-video-noticia/",
+          "published_at": "2026-12-22",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Inambari",
+        "Madre de Dios"
+      ],
+      "evidence_notes": "One reported total across overlapping source coverage; do not count separately by sector. La República also discusses other actions on different dates."
+    },
+    {
+      "id": "PE-MDD-2026-1220-MALINOWSKI-YARINAL",
+      "title": {
+        "pt": "Interdição de garimpo no rio Malinowski",
+        "en": "Illegal mining interdiction on the Malinowski River",
+        "es": "Interdicción de minería ilegal en el río Malinowski"
+      },
+      "summary": {
+        "pt": "Promotoria e Forças Armadas destruíram sete balsas e dois acampamentos usados no garimpo no setor Yarinal. A imprensa situou a ação em 20 de dezembro; a nota da Agência Andina é de 21 de dezembro.",
+        "en": "The public prosecutor's office and armed forces destroyed seven rafts and two mining camps in Yarinal. News coverage dates the operation to December 20; Agencia Andina published its report on December 21.",
+        "es": "El Ministerio Público y las Fuerzas Armadas destruyeron siete balsas y dos campamentos mineros en Yarinal. La prensa sitúa la acción el 20 de diciembre; la Agencia Andina divulgó su nota el 21 de diciembre."
+      },
+      "case_context": {
+        "pt": "[O] Promotoria e Forças Armadas destruíram sete balsas e dois acampamentos usados no garimpo no setor Yarinal. A imprensa situou a ação em 20 de dezembro; a nota da Agência Andina é de 21 de dezembro.\nFontes: [O] https://andina.pe/agencia/noticia-ministerio-publico-coordinacion-las-ff-aa-ejecuta-operativo-contra-mineria-ilegal-1104616.aspx | [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452",
+        "en": "[O] The public prosecutor's office and armed forces destroyed seven rafts and two mining camps in Yarinal. News coverage dates the operation to December 20; Agencia Andina published its report on December 21.\nSources: [O] https://andina.pe/agencia/noticia-ministerio-publico-coordinacion-las-ff-aa-ejecuta-operativo-contra-mineria-ilegal-1104616.aspx | [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452",
+        "es": "[O] El Ministerio Público y las Fuerzas Armadas destruyeron siete balsas y dos campamentos mineros en Yarinal. La prensa sitúa la acción el 20 de diciembre; la Agencia Andina divulgó su nota el 21 de diciembre.\nFuentes: [O] https://andina.pe/agencia/noticia-ministerio-publico-coordinacion-las-ff-aa-ejecuta-operativo-contra-mineria-ilegal-1104616.aspx | [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ministerio Público del Perú",
+        "Fuerzas Armadas del Perú"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": "2026-12-20",
+      "occurred_at_precision": "day",
+      "published_at": "2026-12-21",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "Rio Malinowski, setor Yarinal (referência distrital de Inambari)",
+        "admin1": "Madre de Dios",
+        "country": "Peru",
+        "lat": -12.9767,
+        "lon": -69.9388,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência distrital de Inambari já adotada no Observatório, não coordenadas da ação."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Agencia Andina",
+          "url": "https://andina.pe/agencia/noticia-ministerio-publico-coordinacion-las-ff-aa-ejecuta-operativo-contra-mineria-ilegal-1104616.aspx",
+          "published_at": "2026-12-21",
+          "source_type": "official",
+          "language": "es"
+        },
+        {
+          "publisher": "La República",
+          "url": "https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452",
+          "published_at": "2026-12-22",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Yarinal",
+        "Malinowski"
+      ],
+      "evidence_notes": "The official prosecutor statement is embedded in Agencia Andina. La República specifies Sunday December 20 and covers separate actions in the same article."
+    },
+    {
+      "id": "PE-HUA-2026-1217-18-YUYAPICHIS-PANGUANA",
+      "title": {
+        "pt": "Cinco escavadeiras interditadas em Panguana",
+        "en": "Five excavators interdicted in Panguana",
+        "es": "Interdictan cinco excavadoras en Panguana"
+      },
+      "summary": {
+        "pt": "De 17 a 18 de dezembro, a promotoria ambiental, o SERNANP e a polícia interditaram cinco escavadeiras na Área de Conservação Privada Panguana, distrito de Yuyapichis. Cerca de S/ 8,67 milhões foi a avaliação de bens e insumos atingidos, não uma apreensão de dinheiro.",
+        "en": "From December 17 to 18, environmental prosecutors, the protected areas authority and police interdicted five excavators in the Panguana Private Conservation Area, Yuyapichis district. Roughly PEN 8.67 million was the estimated value of affected assets and supplies, not cash seized.",
+        "es": "Del 17 al 18 de diciembre, la fiscalía ambiental, el SERNANP y la policía interdictaron cinco excavadoras en el Área de Conservación Privada Panguana, distrito de Yuyapichis. Los S/ 8,67 millones corresponden a la estimación de bienes e insumos intervenidos, no efectivo incautado."
+      },
+      "case_context": {
+        "pt": "[O] De 17 a 18 de dezembro, a promotoria ambiental, o SERNANP e a polícia interditaram cinco escavadeiras na Área de Conservação Privada Panguana, distrito de Yuyapichis. Cerca de S/ 8,67 milhões foi a avaliação de bens e insumos atingidos, não uma apreensão de dinheiro.\nFontes: [O] https://diariocorreo.pe/edicion/huanuco/interdictan-cinco-excavadoras-y-bienes-por-mas-de-s-86-millones-en-yuyapichis-noticia/ | [O] https://inforegion.pe/huanuco-destruyen-maquinaria-y-equipos-valorizados-en-mas-de-s-86-millones-utilizados-para-la-mineria-ilegal-en-acp-panguana/",
+        "en": "[O] From December 17 to 18, environmental prosecutors, the protected areas authority and police interdicted five excavators in the Panguana Private Conservation Area, Yuyapichis district. Roughly PEN 8.67 million was the estimated value of affected assets and supplies, not cash seized.\nSources: [O] https://diariocorreo.pe/edicion/huanuco/interdictan-cinco-excavadoras-y-bienes-por-mas-de-s-86-millones-en-yuyapichis-noticia/ | [O] https://inforegion.pe/huanuco-destruyen-maquinaria-y-equipos-valorizados-en-mas-de-s-86-millones-utilizados-para-la-mineria-ilegal-en-acp-panguana/",
+        "es": "[O] Del 17 al 18 de diciembre, la fiscalía ambiental, el SERNANP y la policía interdictaron cinco excavadoras en el Área de Conservación Privada Panguana, distrito de Yuyapichis. Los S/ 8,67 millones corresponden a la estimación de bienes e insumos intervenidos, no efectivo incautado.\nFuentes: [O] https://diariocorreo.pe/edicion/huanuco/interdictan-cinco-excavadoras-y-bienes-por-mas-de-s-86-millones-en-yuyapichis-noticia/ | [O] https://inforegion.pe/huanuco-destruyen-maquinaria-y-equipos-valorizados-en-mas-de-s-86-millones-utilizados-para-la-mineria-ilegal-en-acp-panguana/"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ministerio Público del Perú",
+        "SERNANP",
+        "Policía Nacional del Perú"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "HIGH",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": "2026-12-18",
+      "occurred_at_precision": "operation period 2026-12-17 to 2026-12-18; end day stored",
+      "published_at": "2026-12-19",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "ACP Panguana (referência distrital de Yuyapichis)",
+        "admin1": "Huánuco",
+        "country": "Peru",
+        "lat": -9.63,
+        "lon": -74.99,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "MIDAGRI, Padrón Nacional de Sectores Estadísticos 2024, setor Yuyapichis. Referência distrital, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Área de Conservación Privada Panguana"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Diario Correo",
+          "url": "https://diariocorreo.pe/edicion/huanuco/interdictan-cinco-excavadoras-y-bienes-por-mas-de-s-86-millones-en-yuyapichis-noticia/",
+          "published_at": "2026-12-19",
+          "source_type": "news",
+          "language": "es"
+        },
+        {
+          "publisher": "InfoRegión",
+          "url": "https://inforegion.pe/huanuco-destruyen-maquinaria-y-equipos-valorizados-en-mas-de-s-86-millones-utilizados-para-la-mineria-ilegal-en-acp-panguana/",
+          "published_at": "2026-12-22",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Yuyapichis",
+        "Panguana"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "PE-UCY-2026-1217-NUEVA-REQUENA-AGUAYTIA",
+      "title": {
+        "pt": "Interdição de balsa no rio Aguaytía",
+        "en": "Raft interdiction on the Aguaytía River",
+        "es": "Interdicción de una balsa en el río Aguaytía"
+      },
+      "summary": {
+        "pt": "Em 17 de dezembro, a polícia e a promotoria destruíram uma balsa suspeita de uso no garimpo ilegal em Nueva Requena. O registro contabiliza somente essa balsa; os relatos sobre nove dragas em Curimaná não integram este caso.",
+        "en": "On December 17, police and prosecutors destroyed one raft suspected of use in illegal mining in Nueva Requena. This entry counts that one raft only; reports of nine dredges in Curimaná are not part of the case.",
+        "es": "El 17 de diciembre, la policía y la fiscalía destruyeron una balsa presuntamente usada para minería ilegal en Nueva Requena. Este registro contabiliza solo esa balsa; los reportes de nueve dragas en Curimaná no forman parte del caso."
+      },
+      "case_context": {
+        "pt": "[O] Em 17 de dezembro, a polícia e a promotoria destruíram uma balsa suspeita de uso no garimpo ilegal em Nueva Requena. O registro contabiliza somente essa balsa; os relatos sobre nove dragas em Curimaná não integram este caso.\nFontes: [O] https://www.gacetaucayalina.com/2026/12/destruyen-maquinaria-utilizada-para-mineria-ilegal-en-el-rio-aguaytia-en-nueva-requena.html | [O] https://ahora.com.pe/policiales/destruyen-balsa-mineria-ilegal-rio-aguaytia-nueva-requena",
+        "en": "[O] On December 17, police and prosecutors destroyed one raft suspected of use in illegal mining in Nueva Requena. This entry counts that one raft only; reports of nine dredges in Curimaná are not part of the case.\nSources: [O] https://www.gacetaucayalina.com/2026/12/destruyen-maquinaria-utilizada-para-mineria-ilegal-en-el-rio-aguaytia-en-nueva-requena.html | [O] https://ahora.com.pe/policiales/destruyen-balsa-mineria-ilegal-rio-aguaytia-nueva-requena",
+        "es": "[O] El 17 de diciembre, la policía y la fiscalía destruyeron una balsa presuntamente usada para minería ilegal en Nueva Requena. Este registro contabiliza solo esa balsa; los reportes de nueve dragas en Curimaná no forman parte del caso.\nFuentes: [O] https://www.gacetaucayalina.com/2026/12/destruyen-maquinaria-utilizada-para-mineria-ilegal-en-el-rio-aguaytia-en-nueva-requena.html | [O] https://ahora.com.pe/policiales/destruyen-balsa-mineria-ilegal-rio-aguaytia-nueva-requena"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ministerio Público del Perú",
+        "Policía Nacional del Perú"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": "2026-12-17",
+      "occurred_at_precision": "day",
+      "published_at": "2026-12-17",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "Rio Aguaytía (referência distrital de Nueva Requena)",
+        "admin1": "Ucayali",
+        "country": "Peru",
+        "lat": -8.3,
+        "lon": -74.87,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "INEI, compêndio Ucayali 2010, capital distrital. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Gaceta Ucayalina",
+          "url": "https://www.gacetaucayalina.com/2026/12/destruyen-maquinaria-utilizada-para-mineria-ilegal-en-el-rio-aguaytia-en-nueva-requena.html",
+          "published_at": "2026-12-17",
+          "source_type": "news",
+          "language": "es"
+        },
+        {
+          "publisher": "Diario Ahora",
+          "url": "https://ahora.com.pe/policiales/destruyen-balsa-mineria-ilegal-rio-aguaytia-nueva-requena",
+          "published_at": "2026-12-18",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Nueva Requena",
+        "Aguaytía"
+      ],
+      "evidence_notes": "Both outlets corroborate a single raft in the December 17 action; older Curimaná figures must not be attributed to it."
+    },
+    {
+      "id": "PE-MDD-2026-1215-16-MULTISECTOR",
+      "title": {
+        "pt": "Interdições em cinco setores de Madre de Dios",
+        "en": "Illegal mining interdictions in five sectors of Madre de Dios",
+        "es": "Interdicciones en cinco sectores de Madre de Dios"
+      },
+      "summary": {
+        "pt": "Entre 15 e 16 de dezembro, Forças Armadas e Polícia Nacional inutilizaram 45 balsas e 42 acampamentos em cinco setores, segundo balanço do Comando Conjunto. Houve ações próximas à Reserva Nacional Tambopata. O impacto estimado de S/ 16,17 milhões corresponde a bens e estruturas, não a dinheiro apreendido.",
+        "en": "Between December 15 and 16, the armed forces and national police disabled 45 rafts and 42 camps in five sectors, according to the Joint Command. Some actions took place near the Tambopata National Reserve. The estimated PEN 16.17 million concerns assets and infrastructure, not cash seized.",
+        "es": "Entre el 15 y el 16 de diciembre, las Fuerzas Armadas y la Policía Nacional inutilizaron 45 balsas y 42 campamentos en cinco sectores, según el Comando Conjunto. Hubo actuaciones cerca de la Reserva Nacional Tambopata. La estimación de S/ 16,17 millones corresponde a bienes e infraestructura, no a dinero incautado."
+      },
+      "case_context": {
+        "pt": "[O] Entre 15 e 16 de dezembro, Forças Armadas e Polícia Nacional inutilizaram 45 balsas e 42 acampamentos em cinco setores, segundo balanço do Comando Conjunto. Houve ações próximas à Reserva Nacional Tambopata. O impacto estimado de S/ 16,17 milhões corresponde a bens e estruturas, não a dinheiro apreendido.\nFontes: [O] https://www.desdeadentro.pe/2026/12/mineria-ilegal-madre-de-dios/ | [O] https://actaminera.pe/notas/operaciones-contra-la-mineria-ilegal-en-madre-de-dios-dejan-afectacion-7c0139.html | [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452",
+        "en": "[O] Between December 15 and 16, the armed forces and national police disabled 45 rafts and 42 camps in five sectors, according to the Joint Command. Some actions took place near the Tambopata National Reserve. The estimated PEN 16.17 million concerns assets and infrastructure, not cash seized.\nSources: [O] https://www.desdeadentro.pe/2026/12/mineria-ilegal-madre-de-dios/ | [O] https://actaminera.pe/notas/operaciones-contra-la-mineria-ilegal-en-madre-de-dios-dejan-afectacion-7c0139.html | [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452",
+        "es": "[O] Entre el 15 y el 16 de diciembre, las Fuerzas Armadas y la Policía Nacional inutilizaron 45 balsas y 42 campamentos en cinco sectores, según el Comando Conjunto. Hubo actuaciones cerca de la Reserva Nacional Tambopata. La estimación de S/ 16,17 millones corresponde a bienes e infraestructura, no a dinero incautado.\nFuentes: [O] https://www.desdeadentro.pe/2026/12/mineria-ilegal-madre-de-dios/ | [O] https://actaminera.pe/notas/operaciones-contra-la-mineria-ilegal-en-madre-de-dios-dejan-afectacion-7c0139.html | [O] https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Comando Conjunto de las Fuerzas Armadas",
+        "Policía Nacional del Perú"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "HIGH",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": "2026-12-16",
+      "occurred_at_precision": "operation period 2026-12-15 to 2026-12-16; end day stored",
+      "published_at": "2026-12-18",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "Madre de Dios (referência regional de Tambopata)",
+        "admin1": "Madre de Dios",
+        "country": "Peru",
+        "lat": -12.87,
+        "lon": -69.84,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "Referência regional de Tambopata usada no Observatório; não indica um dos pontos da operação."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Desde Adentro",
+          "url": "https://www.desdeadentro.pe/2026/12/mineria-ilegal-madre-de-dios/",
+          "published_at": "2026-12-18",
+          "source_type": "news",
+          "language": "es"
+        },
+        {
+          "publisher": "Acta Minera",
+          "url": "https://actaminera.pe/notas/operaciones-contra-la-mineria-ilegal-en-madre-de-dios-dejan-afectacion-7c0139.html",
+          "published_at": null,
+          "source_type": "news",
+          "language": "es"
+        },
+        {
+          "publisher": "La República",
+          "url": "https://larepublica.pe/politica/2026/12/22/mineria-ilegal-cada-vez-mas-conectada-con-el-crimen-organizado-trafico-de-oro-hnews-1717452",
+          "published_at": "2026-12-22",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Madre de Dios",
+        "Tambopata"
+      ],
+      "evidence_notes": "One aggregate of five sectors. Acta Minera attributes the tally to a December 17 Armed Forces post; the first independently date-verified press report was December 18."
+    },
+    {
+      "id": "EC-NAPO-2026-1215-PUNI-KOTONA",
+      "title": {
+        "pt": "Interdição de garimpo em Puní Kotona",
+        "en": "Illegal mining interdiction in Puní Kotona",
+        "es": "Interdicción de minería ilegal en Puní Kotona"
+      },
+      "summary": {
+        "pt": "O Exército equatoriano informou o lacre de quatro escavadeiras, a inutilização de seis equipamentos de beneficiamento e o desmonte de dois acampamentos em 15 de dezembro. A imprensa divulgou a ação em 16 de dezembro. É distinta da Guiana Shield II de 10 de dezembro.",
+        "en": "Ecuador's Army reported sealing four excavators, disabling six processing machines and dismantling two camps on December 15. The media reported the action on December 16. It is separate from the December 10 Guiana Shield II operation.",
+        "es": "El Ejército ecuatoriano informó que el 15 de diciembre selló cuatro excavadoras, inutilizó seis equipos de procesamiento y desmanteló dos campamentos. La prensa difundió la acción el 16 de diciembre. Es distinta de Guiana Shield II del 10 de diciembre."
+      },
+      "case_context": {
+        "pt": "[O] O Exército equatoriano informou o lacre de quatro escavadeiras, a inutilização de seis equipamentos de beneficiamento e o desmonte de dois acampamentos em 15 de dezembro. A imprensa divulgou a ação em 16 de dezembro. É distinta da Guiana Shield II de 10 de dezembro.\nFontes: [O] https://www.lahora.com.ec/seguridad/militares-se-desplegaron-por-aire-y-tierra-para-desarticular-redes-de-mineria-ilegal-y-trafico-de-combustible-en-napo-20261216-0015.html | [O] https://www.eluniverso.com/politica/seguridad/operativo-militar-en-napo-causa-afectacion-de-430000-a-redes-de-mineria-ilegal-nota/",
+        "en": "[O] Ecuador's Army reported sealing four excavators, disabling six processing machines and dismantling two camps on December 15. The media reported the action on December 16. It is separate from the December 10 Guiana Shield II operation.\nSources: [O] https://www.lahora.com.ec/seguridad/militares-se-desplegaron-por-aire-y-tierra-para-desarticular-redes-de-mineria-ilegal-y-trafico-de-combustible-en-napo-20261216-0015.html | [O] https://www.eluniverso.com/politica/seguridad/operativo-militar-en-napo-causa-afectacion-de-430000-a-redes-de-mineria-ilegal-nota/",
+        "es": "[O] El Ejército ecuatoriano informó que el 15 de diciembre selló cuatro excavadoras, inutilizó seis equipos de procesamiento y desmanteló dos campamentos. La prensa difundió la acción el 16 de diciembre. Es distinta de Guiana Shield II del 10 de diciembre.\nFuentes: [O] https://www.lahora.com.ec/seguridad/militares-se-desplegaron-por-aire-y-tierra-para-desarticular-redes-de-mineria-ilegal-y-trafico-de-combustible-en-napo-20261216-0015.html | [O] https://www.eluniverso.com/politica/seguridad/operativo-militar-en-napo-causa-afectacion-de-430000-a-redes-de-mineria-ilegal-nota/"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ejército Ecuatoriano"
+      ],
+      "validation_status": "VALIDATED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": "2026-12-15",
+      "occurred_at_precision": "day",
+      "published_at": "2026-12-16",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "Puní Kotona (referência cantonal Carlos Julio Arosemena Tola)",
+        "admin1": "Napo",
+        "country": "Ecuador",
+        "lat": -1.16,
+        "lon": -77.85,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "GAD Provincial de Napo situa a comunidade no cantão; MINTEL, Puntos del Encuentro Amazonía, NAP-I-005, referência da sede, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "La Hora",
+          "url": "https://www.lahora.com.ec/seguridad/militares-se-desplegaron-por-aire-y-tierra-para-desarticular-redes-de-mineria-ilegal-y-trafico-de-combustible-en-napo-20261216-0015.html",
+          "published_at": "2026-12-16",
+          "source_type": "news",
+          "language": "es"
+        },
+        {
+          "publisher": "El Universo",
+          "url": "https://www.eluniverso.com/politica/seguridad/operativo-militar-en-napo-causa-afectacion-de-430000-a-redes-de-mineria-ilegal-nota/",
+          "published_at": "2026-12-16",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Puní Kotona",
+        "Napo"
+      ],
+      "evidence_notes": ""
+    },
+    {
+      "id": "EC-ZCH-2026-1214-CENTINELA-PUBLICATION",
+      "title": {
+        "pt": "Interdição de garimpo em Centinela del Cóndor",
+        "en": "Illegal mining interdiction in Centinela del Cóndor",
+        "es": "Interdicción de minería ilegal en Centinela del Cóndor"
+      },
+      "summary": {
+        "pt": "O Exército equatoriano e a agência reguladora informaram a destruição de duas balsas e uma draga suspeitas de uso no garimpo de ouro. A imprensa divulgou o resultado em 14 de dezembro; a data da ação não foi informada.",
+        "en": "Ecuador's Army and mining regulator reported destroying two barges and a dredge suspected of use in gold mining. The result was published on December 14; the operation date was not reported.",
+        "es": "El Ejército y la agencia reguladora informaron de la destrucción de dos barcazas y una draga presuntamente usadas para extraer oro. La prensa divulgó el resultado el 14 de diciembre; no se indicó la fecha de la acción."
+      },
+      "case_context": {
+        "pt": "[O] O Exército equatoriano e a agência reguladora informaram a destruição de duas balsas e uma draga suspeitas de uso no garimpo de ouro. A imprensa divulgou o resultado em 14 de dezembro; a data da ação não foi informada.\nFontes: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3084 | [O] https://www.lahora.com.ec/seguridad/dos-barcazas-utilizadas-en-mineria-ilegal-fueron-destruidas-en-zamora-chinchipe-20261214-0048.html",
+        "en": "[O] Ecuador's Army and mining regulator reported destroying two barges and a dredge suspected of use in gold mining. The result was published on December 14; the operation date was not reported.\nSources: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3084 | [O] https://www.lahora.com.ec/seguridad/dos-barcazas-utilizadas-en-mineria-ilegal-fueron-destruidas-en-zamora-chinchipe-20261214-0048.html",
+        "es": "[O] El Ejército y la agencia reguladora informaron de la destrucción de dos barcazas y una draga presuntamente usadas para extraer oro. La prensa divulgó el resultado el 14 de diciembre; no se indicó la fecha de la acción.\nFuentes: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3084 | [O] https://www.lahora.com.ec/seguridad/dos-barcazas-utilizadas-en-mineria-ilegal-fueron-destruidas-en-zamora-chinchipe-20261214-0048.html"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ejército Ecuatoriano",
+        "Agencia de Regulación y Control Minero"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Interdiction or enforcement action, not a finding of guilt. No arrests announced in the cited reporting.",
+      "occurred_at": null,
+      "occurred_at_precision": "exact operation day not reported",
+      "published_at": "2026-12-14",
+      "added_at": "2026-12-28T18:03:49.429Z",
+      "updated_at": "2026-12-28T18:03:49.429Z",
+      "backfill": true,
+      "location": {
+        "name": "Centinela del Cóndor (referência cantonal de Zumbi)",
+        "admin1": "Zamora Chinchipe",
+        "country": "Ecuador",
+        "lat": -3.89,
+        "lon": -78.77,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "GAD Centinela del Cóndor identifica Zumbi como sede; referência GeoNames 3649878 arredondada. Não indica o local da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Ejército Ecuatoriano",
+          "url": "https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3084",
+          "published_at": null,
+          "source_type": "official",
+          "language": "es"
+        },
+        {
+          "publisher": "La Hora",
+          "url": "https://www.lahora.com.ec/seguridad/dos-barcazas-utilizadas-en-mineria-ilegal-fueron-destruidas-en-zamora-chinchipe-20261214-0048.html",
+          "published_at": "2026-12-14",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Centinela del Cóndor",
+        "Zamora Chinchipe"
+      ],
+      "evidence_notes": "Newly briefed December 16. December 14 is the verified press publication date, not the intervention date. Distinct from the earlier canonical October 2024 Centinela operation."
+    },
     {
       "id": "BR-AM-2026-1223-TAMOIOTATA-6-ETAPA-16",
       "title": {

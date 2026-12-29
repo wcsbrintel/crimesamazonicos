@@ -1,8 +1,138 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-28T18:29:55.572Z",
+  "generated_at": "2026-12-29T13:14:18.747Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "PE-MDD-2026-1207-LABERINTO-LAGO-PUBLICATION",
+      "title": {
+        "pt": "Interdição de garimpo no lago Laberinto",
+        "en": "Illegal mining interdiction on Lake Laberinto",
+        "es": "Interdicción de minería ilegal en el lago Laberinto"
+      },
+      "summary": {
+        "pt": "A Capitania de Porto de Puerto Maldonado e a Fiscalía Especializada en Materia Ambiental (FEMA) realizaram uma interdição no lago Laberinto. Segundo a DICAPI, foram apreendidos e destruídos 32 balsas do tipo carranchera e 30 motores, entre outros materiais. A nota foi divulgada em 7 de dezembro, sem informar o dia exato da ação ou prisões.",
+        "en": "The Puerto Maldonado Port Captaincy and the specialized environmental prosecutor's office (FEMA) carried out an interdiction on Lake Laberinto. DICAPI reported the seizure and destruction of 32 carranchera-type mining rafts and 30 engines, among other materials. The December 7 statement did not specify the operation date or arrests.",
+        "es": "La Capitanía de Puerto de Puerto Maldonado y la Fiscalía Especializada en Materia Ambiental (FEMA) realizaron una interdicción en el lago Laberinto. La DICAPI informó de la incautación y destrucción de 32 balsas tipo carranchera y 30 motores, entre otros materiales. La nota del 7 de diciembre no precisó la fecha de la intervención ni detenciones."
+      },
+      "case_context": {
+        "pt": "[O] A Capitania de Porto de Puerto Maldonado e a Fiscalía Especializada en Materia Ambiental (FEMA) realizaram uma interdição no lago Laberinto. Segundo a DICAPI, foram apreendidos e destruídos 32 balsas do tipo carranchera e 30 motores, entre outros materiais. A nota foi divulgada em 7 de dezembro, sem informar o dia exato da ação ou prisões.\nFontes: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-lago-laberinto",
+        "en": "[O] The Puerto Maldonado Port Captaincy and the specialized environmental prosecutor's office (FEMA) carried out an interdiction on Lake Laberinto. DICAPI reported the seizure and destruction of 32 carranchera-type mining rafts and 30 engines, among other materials. The December 7 statement did not specify the operation date or arrests.\nSources: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-lago-laberinto",
+        "es": "[O] La Capitanía de Puerto de Puerto Maldonado y la Fiscalía Especializada en Materia Ambiental (FEMA) realizaron una interdicción en el lago Laberinto. La DICAPI informó de la incautación y destrucción de 32 balsas tipo carranchera y 30 motores, entre otros materiales. La nota del 7 de diciembre no precisó la fecha de la intervención ni detenciones.\nFuentes: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-lago-laberinto"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Marina de Guerra del Perú — Capitanía de Puerto de Puerto Maldonado",
+        "Fiscalía Especializada en Materia Ambiental (FEMA)"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Officially reported interdiction, not a finding of guilt. No arrest outcome reported.",
+      "occurred_at": null,
+      "occurred_at_precision": "exact operation day not reported",
+      "published_at": "2026-12-07",
+      "added_at": "2026-12-29T13:14:18.747Z",
+      "updated_at": "2026-12-29T13:14:18.747Z",
+      "backfill": true,
+      "location": {
+        "name": "Lago Laberinto (referência distrital de Puerto Rosario de Laberinto)",
+        "admin1": "Madre de Dios",
+        "country": "Peru",
+        "lat": -12.72,
+        "lon": -69.59,
+        "precision": "district_reference_approximate",
+        "geo_source": "INEI, Directorio Nacional de Municipalidades 2017, Tomo II, p. 102 (capital distrital de Puerto Rosario de Laberinto, arredondada). Referência administrativa, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Dirección General de Capitanías y Guardacostas (DICAPI)",
+          "url": "https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-lago-laberinto",
+          "published_at": "2026-12-07",
+          "source_type": "official",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Laberinto",
+        "minería ilegal"
+      ],
+      "evidence_notes": "Distinct official announcement with different reported equipment counts; no field day or arrest outcome reported. Do not combine with other Madre de Dios operation totals."
+    },
+    {
+      "id": "PE-MDD-2026-1213-LABERINTO-SECTOR-PUBLICATION",
+      "title": {
+        "pt": "Interdição de garimpo no setor Laberinto",
+        "en": "Illegal mining interdiction in the Laberinto sector",
+        "es": "Interdicción de minería ilegal en el sector Laberinto"
+      },
+      "summary": {
+        "pt": "A DICAPI divulgou outra interdição da Capitania de Porto de Puerto Maldonado e da FEMA no setor Laberinto: foram apreendidos e destruídos 12 balsas do tipo carranchera, uma balsa do tipo gringa e 11 motores, entre outros materiais. A nota de 13 de dezembro não informa o dia exato da ação ou prisões.",
+        "en": "DICAPI reported another interdiction by the Puerto Maldonado Port Captaincy and FEMA in the Laberinto sector: 12 carranchera-type rafts, one gringa-type raft and 11 engines, among other materials, were seized and destroyed. The December 13 statement did not specify the operation date or arrests.",
+        "es": "La DICAPI informó de otra interdicción de la Capitanía de Puerto de Puerto Maldonado y la FEMA en el sector Laberinto: se incautaron y destruyeron 12 balsas tipo carranchera, una balsa tipo gringa y 11 motores, entre otros materiales. La nota del 13 de diciembre no precisó la fecha de la intervención ni detenciones."
+      },
+      "case_context": {
+        "pt": "[O] A DICAPI divulgou outra interdição da Capitania de Porto de Puerto Maldonado e da FEMA no setor Laberinto: foram apreendidos e destruídos 12 balsas do tipo carranchera, uma balsa do tipo gringa e 11 motores, entre outros materiais. A nota de 13 de dezembro não informa o dia exato da ação ou prisões.\nFontes: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-sector-laberinto",
+        "en": "[O] DICAPI reported another interdiction by the Puerto Maldonado Port Captaincy and FEMA in the Laberinto sector: 12 carranchera-type rafts, one gringa-type raft and 11 engines, among other materials, were seized and destroyed. The December 13 statement did not specify the operation date or arrests.\nSources: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-sector-laberinto",
+        "es": "[O] La DICAPI informó de otra interdicción de la Capitanía de Puerto de Puerto Maldonado y la FEMA en el sector Laberinto: se incautaron y destruyeron 12 balsas tipo carranchera, una balsa tipo gringa y 11 motores, entre otros materiales. La nota del 13 de diciembre no precisó la fecha de la intervención ni detenciones.\nFuentes: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-sector-laberinto"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Marina de Guerra del Perú — Capitanía de Puerto de Puerto Maldonado",
+        "Fiscalía Especializada en Materia Ambiental (FEMA)"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Officially reported interdiction, not a finding of guilt. No arrest outcome reported.",
+      "occurred_at": null,
+      "occurred_at_precision": "exact operation day not reported",
+      "published_at": "2026-12-13",
+      "added_at": "2026-12-29T13:14:18.747Z",
+      "updated_at": "2026-12-29T13:14:18.747Z",
+      "backfill": true,
+      "location": {
+        "name": "Setor Laberinto (referência distrital de Puerto Rosario de Laberinto)",
+        "admin1": "Madre de Dios",
+        "country": "Peru",
+        "lat": -12.72,
+        "lon": -69.59,
+        "precision": "district_reference_approximate",
+        "geo_source": "INEI, Directorio Nacional de Municipalidades 2017, Tomo II, p. 102 (capital distrital de Puerto Rosario de Laberinto, arredondada). Referência administrativa, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Dirección General de Capitanías y Guardacostas (DICAPI)",
+          "url": "https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-puerto-maldonado-ejecuta-operativo-de-interdiccion-contra-la-mineria-ilegal-en-el-sector-laberinto",
+          "published_at": "2026-12-13",
+          "source_type": "official",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Laberinto",
+        "minería ilegal"
+      ],
+      "evidence_notes": "Distinct official announcement with different reported equipment counts; no field day or arrest outcome reported. Do not combine with other Madre de Dios operation totals."
+    },
     {
       "id": "BR-MA-2026-1216-OTEFIS-PACA",
       "title": {

@@ -1,8 +1,153 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-29T13:14:18.747Z",
+  "generated_at": "2026-12-29T21:13:36.749Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "PE-HUA-UCY-2026-1204-06-GUARDIAMARINA-SAN-MARTIN",
+      "title": {
+        "pt": "Operação Guardiamarina San Martín — Huánuco e Ucayali",
+        "en": "Guardiamarina San Martín operation — Huánuco and Ucayali",
+        "es": "Operativo Guardiamarina San Martín — Huánuco y Ucayali"
+      },
+      "summary": {
+        "pt": "De 4 a 6 de dezembro, a Marinha e o Ministério Público interditaram 19 balsas-dragas suspeitas de uso na mineração ilegal em Huánuco e Ucayali. A promotoria determinou a destruição dos equipamentos. Em duas áreas vinculadas ao REINFO, registrou deficiências e 12 máquinas presentes, sem informar interdição dessas máquinas.",
+        "en": "From December 4 to 6, the Navy and prosecutors interdicted 19 dredging rafts suspected of use in illegal mining in Huánuco and Ucayali. Prosecutors ordered destruction of equipment. Two REINFO-linked mining areas were inspected; deficiencies and 12 machines present were documented, with no reported interdiction of those machines.",
+        "es": "Del 4 al 6 de diciembre, la Marina y el Ministerio Público interdictaron 19 balsas dragas presuntamente usadas en minería ilegal en Huánuco y Ucayali. La fiscalía dispuso la destrucción de equipos. En dos áreas vinculadas al REINFO se documentaron deficiencias y la presencia de 12 maquinarias, sin informar su interdicción."
+      },
+      "case_context": {
+        "pt": "[O] De 4 a 6 de dezembro, a Marinha e o Ministério Público interditaram 19 balsas-dragas suspeitas de uso na mineração ilegal em Huánuco e Ucayali. A promotoria determinou a destruição dos equipamentos. Em duas áreas vinculadas ao REINFO, registrou deficiências e 12 máquinas presentes, sem informar interdição dessas máquinas.\nFontes: [O] https://www.dicapi.mil.pe/noticias/marina-de-guerra-del-peru-realiza-operativo-guardiamarina-san-martin-contra-la-mineria-ilegal-en-huanuco-y-ucayali",
+        "en": "[O] From December 4 to 6, the Navy and prosecutors interdicted 19 dredging rafts suspected of use in illegal mining in Huánuco and Ucayali. Prosecutors ordered destruction of equipment. Two REINFO-linked mining areas were inspected; deficiencies and 12 machines present were documented, with no reported interdiction of those machines.\nSources: [O] https://www.dicapi.mil.pe/noticias/marina-de-guerra-del-peru-realiza-operativo-guardiamarina-san-martin-contra-la-mineria-ilegal-en-huanuco-y-ucayali",
+        "es": "[O] Del 4 al 6 de diciembre, la Marina y el Ministerio Público interdictaron 19 balsas dragas presuntamente usadas en minería ilegal en Huánuco y Ucayali. La fiscalía dispuso la destrucción de equipos. En dos áreas vinculadas al REINFO se documentaron deficiencias y la presencia de 12 maquinarias, sin informar su interdicción.\nFuentes: [O] https://www.dicapi.mil.pe/noticias/marina-de-guerra-del-peru-realiza-operativo-guardiamarina-san-martin-contra-la-mineria-ilegal-en-huanuco-y-ucayali"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Guardiamarina San Martín",
+      "agencies": [
+        "Marina de Guerra del Perú",
+        "Capitanía de Puerto de Pucallpa",
+        "Ministerio Público del Perú",
+        "Fiscalía Especializada en Materia Ambiental"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Officially reported interdiction of suspected illegal-mining equipment; destruction ordered, not a finding of individual guilt. No arrests reported.",
+      "occurred_at": "2026-12-06",
+      "occurred_at_precision": "operation period 2026-12-04 to 2026-12-06; end day stored",
+      "published_at": "2026-12-08",
+      "added_at": "2026-12-29T21:13:36.749Z",
+      "updated_at": "2026-12-29T21:13:36.749Z",
+      "backfill": true,
+      "location": {
+        "name": "Huánuco e Ucayali (referência de Tournavista)",
+        "admin1": "Huánuco / Ucayali",
+        "country": "Peru",
+        "lat": -8.93,
+        "lon": -74.71,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "SENAMHI, boletim novembro 2019, p. 6, estação Tournavista: referência distrital aproximada, não localização da operação."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "DICAPI",
+          "url": "https://www.dicapi.mil.pe/noticias/marina-de-guerra-del-peru-realiza-operativo-guardiamarina-san-martin-contra-la-mineria-ilegal-en-huanuco-y-ucayali",
+          "published_at": "2026-12-08",
+          "source_type": "official",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Guardiamarina San Martín",
+        "Huánuco",
+        "Ucayali",
+        "Tournavista",
+        "REINFO"
+      ],
+      "evidence_notes": "The official release reports one multi-location operation, not counts by locality. The 12 machines observed in REINFO-linked areas are not counted as interdicted. No exact intervention coordinates or reported arrests."
+    },
+    {
+      "id": "PE-UCY-2026-1219-20-NUEVA-REQUENA-AGUAYTIA",
+      "title": {
+        "pt": "Dez balsas-dragas destruídas no rio Aguaytía",
+        "en": "Ten dredging rafts destroyed on the Aguaytía River",
+        "es": "Diez balsas dragas destruidas en el río Aguaytía"
+      },
+      "summary": {
+        "pt": "De 19 a 20 de dezembro, a Marinha do Peru e a promotoria ambiental destruíram dez balsas-dragas e materiais usados na mineração ilegal nas imediações de Nueva Requena, Ucayali. A ação, divulgada em 22 de dezembro, é distinta da interdição de uma balsa em 17 de dezembro.",
+        "en": "On December 19–20, Peru's Navy and environmental prosecutors destroyed ten dredging rafts and materials used in illegal mining near Nueva Requena, Ucayali. The operation, reported December 22, is distinct from the interdiction of one raft on December 17.",
+        "es": "Del 19 al 20 de diciembre, la Marina del Perú y la fiscalía ambiental destruyeron diez balsas dragas y materiales empleados en minería ilegal en inmediaciones de Nueva Requena, Ucayali. El operativo, difundido el 22 de diciembre, es distinto de la interdicción de una balsa del 17 de diciembre."
+      },
+      "case_context": {
+        "pt": "[O] De 19 a 20 de dezembro, a Marinha do Peru e a promotoria ambiental destruíram dez balsas-dragas e materiais usados na mineração ilegal nas imediações de Nueva Requena, Ucayali. A ação, divulgada em 22 de dezembro, é distinta da interdição de uma balsa em 17 de dezembro.\nFontes: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-pucallpa-realiza-operativo-contra-la-mineria-ilegal-en-el-rio-aguaytia | [O] https://ahora.com.pe/policiales/operativo-rio-aguaytia-diez-balsas-draga-mineria-ilegal",
+        "en": "[O] On December 19–20, Peru's Navy and environmental prosecutors destroyed ten dredging rafts and materials used in illegal mining near Nueva Requena, Ucayali. The operation, reported December 22, is distinct from the interdiction of one raft on December 17.\nSources: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-pucallpa-realiza-operativo-contra-la-mineria-ilegal-en-el-rio-aguaytia | [O] https://ahora.com.pe/policiales/operativo-rio-aguaytia-diez-balsas-draga-mineria-ilegal",
+        "es": "[O] Del 19 al 20 de diciembre, la Marina del Perú y la fiscalía ambiental destruyeron diez balsas dragas y materiales empleados en minería ilegal en inmediaciones de Nueva Requena, Ucayali. El operativo, difundido el 22 de diciembre, es distinto de la interdicción de una balsa del 17 de diciembre.\nFuentes: [O] https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-pucallpa-realiza-operativo-contra-la-mineria-ilegal-en-el-rio-aguaytia | [O] https://ahora.com.pe/policiales/operativo-rio-aguaytia-diez-balsas-draga-mineria-ilegal"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Marina de Guerra del Perú",
+        "Capitanía de Puerto de Pucallpa",
+        "Ministerio Público del Perú",
+        "Fiscalía Especializada en Materia Ambiental"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Officially reported destruction of equipment in enforcement action, not a finding of individual guilt. No arrests reported.",
+      "occurred_at": "2026-12-20",
+      "occurred_at_precision": "operation period 2026-12-19 to 2026-12-20; end day stored",
+      "published_at": "2026-12-22",
+      "added_at": "2026-12-29T21:13:36.749Z",
+      "updated_at": "2026-12-29T21:13:36.749Z",
+      "backfill": true,
+      "location": {
+        "name": "Rio Aguaytía (referência distrital de Nueva Requena)",
+        "admin1": "Ucayali",
+        "country": "Peru",
+        "lat": -8.3,
+        "lon": -74.87,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "INEI, compêndio Ucayali 2010, capital distrital. Referência cartográfica, não ponto da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "DICAPI",
+          "url": "https://www.dicapi.mil.pe/noticias/capitania-de-puerto-de-pucallpa-realiza-operativo-contra-la-mineria-ilegal-en-el-rio-aguaytia",
+          "published_at": "2026-12-22",
+          "source_type": "official",
+          "language": "es"
+        },
+        {
+          "publisher": "Diario Ahora",
+          "url": "https://ahora.com.pe/policiales/operativo-rio-aguaytia-diez-balsas-draga-mineria-ilegal",
+          "published_at": "2026-12-24",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Nueva Requena",
+        "Aguaytía",
+        "Ucayali"
+      ],
+      "evidence_notes": "Official DICAPI release and later reporting describe dates 19–20 December and ten rafts; the December 17 one-raft case is separate. No arrests or assets by individual locality reported."
+    },
     {
       "id": "PE-MDD-2026-1207-LABERINTO-LAGO-PUBLICATION",
       "title": {

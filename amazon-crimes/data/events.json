@@ -1,8 +1,225 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-30T13:13:39.602Z",
+  "generated_at": "2026-12-30T21:13:52.309Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "BR-RO-2026-1202-03-ESCUDO-AMAZONICO",
+      "title": {
+        "pt": "Operação Escudo Amazônico combate mineração ilegal em terras indígenas",
+        "en": "Escudo Amazônico operation targets illegal mining on Indigenous Lands",
+        "es": "Operativo Escudo Amazônico combate minería ilegal en tierras indígenas"
+      },
+      "summary": {
+        "pt": "Em 2 e 3 de dezembro, PF e Ibama inutilizaram duas escavadeiras hidráulicas, quatro motores estacionários, um gerador e dois acampamentos utilizados na extração ilegal de minério nas TIs Roosevelt e Parque do Aripuanã, em Espigão d'Oeste. Não foram divulgadas prisões.",
+        "en": "On December 2–3, Federal Police and Ibama disabled two hydraulic excavators, four stationary engines, one generator and two camps used in illegal mineral extraction within Roosevelt and Parque do Aripuanã Indigenous Lands, in Espigão d'Oeste. No arrests were reported.",
+        "es": "El 2 y 3 de diciembre, la Policía Federal e Ibama inutilizaron dos excavadoras hidráulicas, cuatro motores estacionarios, un generador y dos campamentos usados en la extracción ilegal de minerales en las tierras indígenas Roosevelt y Parque do Aripuanã, en Espigão d'Oeste. No se informaron detenciones."
+      },
+      "case_context": {
+        "pt": "[O] Em 2 e 3 de dezembro, PF e Ibama inutilizaram duas escavadeiras hidráulicas, quatro motores estacionários, um gerador e dois acampamentos utilizados na extração ilegal de minério nas TIs Roosevelt e Parque do Aripuanã, em Espigão d'Oeste. Não foram divulgadas prisões.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-ibama-realizam-acao-de-combate-ao-garimpo-ilegal-em-terra-indigena-em-rondonia/",
+        "en": "[O] On December 2–3, Federal Police and Ibama disabled two hydraulic excavators, four stationary engines, one generator and two camps used in illegal mineral extraction within Roosevelt and Parque do Aripuanã Indigenous Lands, in Espigão d'Oeste. No arrests were reported.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-ibama-realizam-acao-de-combate-ao-garimpo-ilegal-em-terra-indigena-em-rondonia/",
+        "es": "[O] El 2 y 3 de diciembre, la Policía Federal e Ibama inutilizaron dos excavadoras hidráulicas, cuatro motores estacionarios, un generador y dos campamentos usados en la extracción ilegal de minerales en las tierras indígenas Roosevelt y Parque do Aripuanã, en Espigão d'Oeste. No se informaron detenciones.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-ibama-realizam-acao-de-combate-ao-garimpo-ilegal-em-terra-indigena-em-rondonia/"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Escudo Amazônico",
+      "agencies": [
+        "Polícia Federal",
+        "Ibama"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Officially reported disabling of equipment and camps; no arrest reported; not a finding of individual guilt.",
+      "occurred_at": "2026-12-03",
+      "occurred_at_precision": "verified range 2026-12-02 to 2026-12-03; end day used as reference",
+      "published_at": "2026-12-04",
+      "added_at": "2026-12-30T21:13:52.309Z",
+      "updated_at": "2026-12-30T21:13:52.309Z",
+      "backfill": true,
+      "location": {
+        "name": "TIs Roosevelt e Parque do Aripuanã (referência de Espigão d'Oeste)",
+        "admin1": "Rondônia",
+        "country": "Brazil",
+        "lat": -11.53,
+        "lon": -61.02,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal de Espigão d'Oeste 2020; referência da sede municipal aproximada, não coordenada da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Terras Indígenas Roosevelt e Parque do Aripuanã"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-ibama-realizam-acao-de-combate-ao-garimpo-ilegal-em-terra-indigena-em-rondonia/",
+          "published_at": "2026-12-04",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Escudo Amazônico",
+        "Roosevelt",
+        "Parque do Aripuanã"
+      ],
+      "evidence_notes": "Separate action from Harpia (November 11–12); Dec 7 was an update to the source, not a new action. No per-TI figures or exact field coordinates."
+    },
+    {
+      "id": "BR-RO-2026-1127-MADEIRA-MAMORE-II-IGARAPE-LAGE",
+      "title": {
+        "pt": "Madeira-Mamoré II fiscaliza extração ilegal de madeira na TI Igarapé Lage",
+        "en": "Madeira-Mamoré II action addresses illegal logging in Igarapé Lage Indigenous Land",
+        "es": "Madeira-Mamoré II fiscaliza extracción ilegal de madera en la TI Igarapé Lage"
+      },
+      "summary": {
+        "pt": "Em 27 de novembro, PF, Funai, Força Nacional, Polícia Militar e Ibama identificaram locais de extração ilegal de madeira e um veículo utilizado no transporte na TI Igarapé Lage, em Nova Mamoré. Foram adotadas medidas administrativas para impedir o uso do material e do veículo. A PF não especificou apreensão, destruição, prisões, espécies ou volumes.",
+        "en": "On November 27, Federal Police, Funai, National Force, Military Police and Ibama identified illegal logging sites and a vehicle used to transport timber within Igarapé Lage Indigenous Land, Nova Mamoré. Administrative measures were taken to prevent use of the material and vehicle. The release did not specify seizure, destruction, arrests, species or timber volume.",
+        "es": "El 27 de noviembre, la Policía Federal, Funai, Fuerza Nacional, Policía Militar e Ibama identificaron sitios de tala ilegal y un vehículo usado para transportar madera dentro de la tierra indígena Igarapé Lage, Nova Mamoré. Se adoptaron medidas administrativas para impedir el uso del material y vehículo. No se precisaron incautaciones, destrucción, detenciones, especies ni volumen de madera."
+      },
+      "case_context": {
+        "pt": "[O] Em 27 de novembro, PF, Funai, Força Nacional, Polícia Militar e Ibama identificaram locais de extração ilegal de madeira e um veículo utilizado no transporte na TI Igarapé Lage, em Nova Mamoré. Foram adotadas medidas administrativas para impedir o uso do material e do veículo. A PF não especificou apreensão, destruição, prisões, espécies ou volumes.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-na-terra-indigena-igarape-lage-em-rondonia/",
+        "en": "[O] On November 27, Federal Police, Funai, National Force, Military Police and Ibama identified illegal logging sites and a vehicle used to transport timber within Igarapé Lage Indigenous Land, Nova Mamoré. Administrative measures were taken to prevent use of the material and vehicle. The release did not specify seizure, destruction, arrests, species or timber volume.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-na-terra-indigena-igarape-lage-em-rondonia/",
+        "es": "[O] El 27 de noviembre, la Policía Federal, Funai, Fuerza Nacional, Policía Militar e Ibama identificaron sitios de tala ilegal y un vehículo usado para transportar madera dentro de la tierra indígena Igarapé Lage, Nova Mamoré. Se adoptaron medidas administrativas para impedir el uso del material y vehículo. No se precisaron incautaciones, destrucción, detenciones, especies ni volumen de madera.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-na-terra-indigena-igarape-lage-em-rondonia/"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": "Madeira-Mamoré II",
+      "agencies": [
+        "Polícia Federal",
+        "Funai",
+        "Força Nacional de Segurança Pública",
+        "Polícia Militar de Rondônia",
+        "Ibama"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Administrative enforcement measures confirmed; investigation continues. No explicit seizure, destruction or arrests stated.",
+      "occurred_at": "2026-11-27",
+      "occurred_at_precision": "day verified",
+      "published_at": "2026-11-29",
+      "added_at": "2026-12-30T21:13:52.309Z",
+      "updated_at": "2026-12-30T21:13:52.309Z",
+      "backfill": true,
+      "location": {
+        "name": "Nova Mamoré — TI Igarapé Lage (referência municipal)",
+        "admin1": "Rondônia",
+        "country": "Brazil",
+        "lat": -10.4093,
+        "lon": -65.3268,
+        "precision": "municipality_centroid_approximate",
+        "geo_source": "Approximate municipal reference, not geolocated enforcement point"
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Terra Indígena Igarapé Lage"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-na-terra-indigena-igarape-lage-em-rondonia/",
+          "published_at": "2026-11-29",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Madeira-Mamoré II",
+        "Igarapé Lage",
+        "Nova Mamoré"
+      ],
+      "evidence_notes": "Distinct November 27 field action within existing umbrella campaign. Prior Vigília November 2–3 and October 9 results not allocated to this record. No crossing into Bolivia established."
+    },
+    {
+      "id": "EC-NAPO-2026-1210-GUIANA-SHIELD-II-SINDY",
+      "title": {
+        "pt": "Guiana Shield II — operação contra suspeita de mineração ilegal em Napo",
+        "en": "Guiana Shield II — operation against suspected illegal mining in Napo",
+        "es": "Guiana Shield II — operativo contra presunta minería ilegal en Napo"
+      },
+      "summary": {
+        "pt": "Em 10 de dezembro, a Polícia Nacional do Equador informou dez detenções, duas escavadeiras e três classificadoras inabilitadas em ação contra mineração ilegal em Sindy, no cantão Tena. Foram recolhidos 20 kg de material mineralizado, não identificado como ouro. Em 11 de dezembro, em relato fortemente compatível, a Fiscalía anunciou acusação formal de seis pessoas por suspeita de atividade ilícita de recursos minerais; o juiz não reconheceu flagrante para as outras quatro. A Fiscalía reportou quatro classificadoras destruídas; os números não são somados.",
+        "en": "On December 10, Ecuador's National Police reported ten apprehensions, two excavators and three classifiers disabled in an illegal-mining operation in Sindy, Tena canton. Evidence included 20 kg of mineralized material, not identified as gold. On December 11, in a strongly matching account, prosecutors announced formal charges against six people for suspected illicit mineral resource activity; the judge did not recognize flagrancy for the other four. Prosecutors reported four classifiers destroyed; the counts are not additive.",
+        "es": "El 10 de diciembre, la Policía Nacional de Ecuador informó diez aprehensiones y dos excavadoras y tres clasificadoras inhabilitadas en una intervención contra la minería ilegal en Sindy, cantón Tena. Se levantaron 20 kg de material mineralizado, no identificado como oro. El 11 de diciembre, en un relato con fuerte correspondencia, la Fiscalía anunció la formulación de cargos contra seis personas por presunta actividad ilícita de recursos mineros; el juez no calificó la flagrancia de las otras cuatro. La Fiscalía informó cuatro clasificadoras destruidas; las cifras no son acumulables."
+      },
+      "case_context": {
+        "pt": "[O] Em 10 de dezembro, a Polícia Nacional do Equador informou dez detenções, duas escavadeiras e três classificadoras inabilitadas em ação contra mineração ilegal em Sindy, no cantão Tena. Foram recolhidos 20 kg de material mineralizado, não identificado como ouro. Em 11 de dezembro, em relato fortemente compatível, a Fiscalía anunciou acusação formal de seis pessoas por suspeita de atividade ilícita de recursos minerais; o juiz não reconheceu flagrante para as outras quatro. A Fiscalía reportou quatro classificadoras destruídas; os números não são somados.\nFontes: [O] https://noticias.policia.gob.ec/operativo-contra-la-mineria-ilegal-en-napo-deja-como-resultado-10-aprehendidos-y-maquinaria-inhabilitada/ | [O] https://www.fiscalia.gob.ec/6-personas-son-procesadas-por-presunta-mineria-ilegal-en-napo/ | [O] https://www.eloriente.com/articulo/mineria-ilegal-en-napo-10-aprehendidos-y-maquinaria-inhabilitada/60634",
+        "en": "[O] On December 10, Ecuador's National Police reported ten apprehensions, two excavators and three classifiers disabled in an illegal-mining operation in Sindy, Tena canton. Evidence included 20 kg of mineralized material, not identified as gold. On December 11, in a strongly matching account, prosecutors announced formal charges against six people for suspected illicit mineral resource activity; the judge did not recognize flagrancy for the other four. Prosecutors reported four classifiers destroyed; the counts are not additive.\nSources: [O] https://noticias.policia.gob.ec/operativo-contra-la-mineria-ilegal-en-napo-deja-como-resultado-10-aprehendidos-y-maquinaria-inhabilitada/ | [O] https://www.fiscalia.gob.ec/6-personas-son-procesadas-por-presunta-mineria-ilegal-en-napo/ | [O] https://www.eloriente.com/articulo/mineria-ilegal-en-napo-10-aprehendidos-y-maquinaria-inhabilitada/60634",
+        "es": "[O] El 10 de diciembre, la Policía Nacional de Ecuador informó diez aprehensiones y dos excavadoras y tres clasificadoras inhabilitadas en una intervención contra la minería ilegal en Sindy, cantón Tena. Se levantaron 20 kg de material mineralizado, no identificado como oro. El 11 de diciembre, en un relato con fuerte correspondencia, la Fiscalía anunció la formulación de cargos contra seis personas por presunta actividad ilícita de recursos mineros; el juez no calificó la flagrancia de las otras cuatro. La Fiscalía informó cuatro clasificadoras destruidas; las cifras no son acumulables.\nFuentes: [O] https://noticias.policia.gob.ec/operativo-contra-la-mineria-ilegal-en-napo-deja-como-resultado-10-aprehendidos-y-maquinaria-inhabilitada/ | [O] https://www.fiscalia.gob.ec/6-personas-son-procesadas-por-presunta-mineria-ilegal-en-napo/ | [O] https://www.eloriente.com/articulo/mineria-ilegal-en-napo-10-aprehendidos-y-maquinaria-inhabilitada/60634"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Guiana Shield II",
+      "agencies": [
+        "Policía Nacional del Ecuador",
+        "Agencia de Regulación y Control Minero",
+        "Fiscalía General del Estado",
+        "Fuerzas Armadas del Ecuador"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Ten apprehensions confirmed; six charges in corroborated account, no flagrancy recognized for other four; no conviction or final disposition reported.",
+      "occurred_at": "2026-12-10",
+      "occurred_at_precision": "day verified",
+      "published_at": "2026-12-10",
+      "added_at": "2026-12-30T21:13:52.309Z",
+      "updated_at": "2026-12-30T21:13:52.309Z",
+      "backfill": true,
+      "location": {
+        "name": "Cantão Tena, Napo (referência municipal)",
+        "admin1": "Napo",
+        "country": "Ecuador",
+        "lat": -0.99,
+        "lon": -77.82,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "GAD Provincial de Napo confirma Sindy na paróquia Puerto Napo, cantão Tena; referência cartográfica da sede de Tena já utilizada na base, não ponto da operação."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Policía Nacional del Ecuador",
+          "url": "https://noticias.policia.gob.ec/operativo-contra-la-mineria-ilegal-en-napo-deja-como-resultado-10-aprehendidos-y-maquinaria-inhabilitada/",
+          "published_at": "2026-12-10",
+          "source_type": "official",
+          "language": "es"
+        },
+        {
+          "publisher": "Fiscalía General del Estado",
+          "url": "https://www.fiscalia.gob.ec/6-personas-son-procesadas-por-presunta-mineria-ilegal-en-napo/",
+          "published_at": "2026-12-11",
+          "source_type": "official",
+          "language": "es"
+        },
+        {
+          "publisher": "El Oriente",
+          "url": "https://www.eloriente.com/articulo/mineria-ilegal-en-napo-10-aprehendidos-y-maquinaria-inhabilitada/60634",
+          "published_at": "2026-12-11",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Guiana Shield II",
+        "Tena",
+        "Napo"
+      ],
+      "evidence_notes": "Police source identifies Sindy, dated Dec 10. Fiscalía report on Dec 11 does not explicitly name operation or community; date, agencies, ten apprehensions and news cross-reference strongly match. Police states three classifiers disabled, prosecutor four destroyed; no count reconciliation or addition. Not a regional or international campaign total; no cross-border movement established. Water sampling does not establish mercury presence."
+    },
     {
       "id": "BR-RO-2026-1208-CARGA-ORGANIZADA",
       "title": {

@@ -1,8 +1,207 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-29T21:13:36.749Z",
+  "generated_at": "2026-12-30T13:13:39.602Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "BR-RO-2026-1208-CARGA-ORGANIZADA",
+      "title": {
+        "pt": "Operação Carga Organizada apura extração e comércio ilegal de madeira",
+        "en": "Carga Organizada operation investigates illegal timber extraction and trade",
+        "es": "Operativo Carga Organizada investiga extracción y comercio ilegal de madera"
+      },
+      "summary": {
+        "pt": "Em 8 de dezembro, a PF cumpriu quatro mandados de busca e apreensão em Espigão d'Oeste e Pimenta Bueno. A investigação apura extração de madeira das TIs Roosevelt e Parque do Aripuanã, transporte, beneficiamento e revenda. A PF não informou novas prisões ou volume apreendido nesta ação.",
+        "en": "On December 8, Federal Police executed four search warrants in Espigão d'Oeste and Pimenta Bueno. The investigation concerns alleged timber extraction from Roosevelt and Parque do Aripuanã Indigenous Lands, transport, processing and resale. No new arrests or seized timber volume were reported for this action.",
+        "es": "El 8 de diciembre, la Policía Federal ejecutó cuatro órdenes de registro e incautación en Espigão d'Oeste y Pimenta Bueno. Se investiga la presunta extracción de madera de las tierras indígenas Roosevelt y Parque do Aripuanã, su transporte, procesamiento y reventa. No se informaron nuevas detenciones ni volumen de madera incautada en esta acción."
+      },
+      "case_context": {
+        "pt": "[O] Em 8 de dezembro, a PF cumpriu quatro mandados de busca e apreensão em Espigão d'Oeste e Pimenta Bueno. A investigação apura extração de madeira das TIs Roosevelt e Parque do Aripuanã, transporte, beneficiamento e revenda. A PF não informou novas prisões ou volume apreendido nesta ação.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-combate-extracao-ilegal-de-madeira-em-rondonia/",
+        "en": "[O] On December 8, Federal Police executed four search warrants in Espigão d'Oeste and Pimenta Bueno. The investigation concerns alleged timber extraction from Roosevelt and Parque do Aripuanã Indigenous Lands, transport, processing and resale. No new arrests or seized timber volume were reported for this action.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-combate-extracao-ilegal-de-madeira-em-rondonia/",
+        "es": "[O] El 8 de diciembre, la Policía Federal ejecutó cuatro órdenes de registro e incautación en Espigão d'Oeste y Pimenta Bueno. Se investiga la presunta extracción de madera de las tierras indígenas Roosevelt y Parque do Aripuanã, su transporte, procesamiento y reventa. No se informaron nuevas detenciones ni volumen de madera incautada en esta acción.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-combate-extracao-ilegal-de-madeira-em-rondonia/"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": "Carga Organizada",
+      "agencies": [
+        "Polícia Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Confirmed execution of four search warrants, not a finding of guilt. Indigenous lands are the alleged timber origin, not the verified locations of searches. Earlier arrest mentioned as investigation origin, no new arrest; distinct dated action from September 16 and November 24, relationship between investigations not established.",
+      "occurred_at": "2026-12-08",
+      "occurred_at_precision": "day verified",
+      "published_at": "2026-12-08",
+      "added_at": "2026-12-30T13:13:39.602Z",
+      "updated_at": "2026-12-30T13:13:39.602Z",
+      "backfill": true,
+      "location": {
+        "name": "Espigão d'Oeste e Pimenta Bueno (referência de Espigão d'Oeste)",
+        "admin1": "Rondônia",
+        "country": "Brazil",
+        "lat": -11.53,
+        "lon": -61.02,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal de Espigão d'Oeste 2020; referência da sede municipal aproximada, não coordenada da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-combate-extracao-ilegal-de-madeira-em-rondonia/",
+          "published_at": "2026-12-08",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Carga Organizada",
+        "Espigão d'Oeste",
+        "Roosevelt",
+        "Parque do Aripuanã"
+      ],
+      "evidence_notes": "Confirmed execution of four search warrants, not a finding of guilt. Indigenous lands are the alleged timber origin, not the verified locations of searches. Earlier arrest mentioned as investigation origin, no new arrest; distinct dated action from September 16 and November 24, relationship between investigations not established."
+    },
+    {
+      "id": "BR-RO-2026-1124-ARCO-DA-MATA",
+      "title": {
+        "pt": "Operação Arco da Mata investiga cadeia de madeira ilegal",
+        "en": "Arco da Mata operation investigates illegal timber supply chain",
+        "es": "Operativo Arco da Mata investiga la cadena de madera ilegal"
+      },
+      "summary": {
+        "pt": "Em 24 de novembro, a PF cumpriu três mandados de busca e apreensão em Espigão d'Oeste. A investigação apura a extração e comercialização de madeira supostamente retirada das TIs Roosevelt e Parque do Aripuanã, além de indícios de movimentação financeira incompatível com a renda declarada. Não houve divulgação de novas prisões ou volume de madeira apreendido nessa ação.",
+        "en": "On November 24, Federal Police executed three search warrants in Espigão d'Oeste. The investigation concerns alleged timber extraction and trade from Roosevelt and Parque do Aripuanã Indigenous Lands and indications of financial activity inconsistent with declared income. No new arrests or seized timber volume were reported for this action.",
+        "es": "El 24 de noviembre, la Policía Federal ejecutó tres órdenes de registro e incautación en Espigão d'Oeste. Se investiga la extracción y comercialización de madera presuntamente procedente de las tierras indígenas Roosevelt y Parque do Aripuanã, así como indicios de movimientos financieros incompatibles con los ingresos declarados. No se informaron nuevas detenciones ni volumen de madera incautada en esta acción."
+      },
+      "case_context": {
+        "pt": "[O] Em 24 de novembro, a PF cumpriu três mandados de busca e apreensão em Espigão d'Oeste. A investigação apura a extração e comercialização de madeira supostamente retirada das TIs Roosevelt e Parque do Aripuanã, além de indícios de movimentação financeira incompatível com a renda declarada. Não houve divulgação de novas prisões ou volume de madeira apreendido nessa ação.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-em-terras-indigenas-de-rondonia/",
+        "en": "[O] On November 24, Federal Police executed three search warrants in Espigão d'Oeste. The investigation concerns alleged timber extraction and trade from Roosevelt and Parque do Aripuanã Indigenous Lands and indications of financial activity inconsistent with declared income. No new arrests or seized timber volume were reported for this action.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-em-terras-indigenas-de-rondonia/",
+        "es": "[O] El 24 de noviembre, la Policía Federal ejecutó tres órdenes de registro e incautación en Espigão d'Oeste. Se investiga la extracción y comercialización de madera presuntamente procedente de las tierras indígenas Roosevelt y Parque do Aripuanã, así como indicios de movimientos financieros incompatibles con los ingresos declarados. No se informaron nuevas detenciones ni volumen de madera incautada en esta acción.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-em-terras-indigenas-de-rondonia/"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": "Arco da Mata",
+      "agencies": [
+        "Polícia Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Confirmed execution of three search warrants; underlying alleged offences not adjudicated. Past arrests referenced as investigation history, not November 24 outcomes. Indigenous lands are alleged origin of timber, not warrant execution point. Separate dated action; investigation link to other operations unconfirmed.",
+      "occurred_at": "2026-11-24",
+      "occurred_at_precision": "day verified",
+      "published_at": "2026-11-25",
+      "added_at": "2026-12-30T13:13:39.602Z",
+      "updated_at": "2026-12-30T13:13:39.602Z",
+      "backfill": true,
+      "location": {
+        "name": "Espigão d'Oeste (referência municipal)",
+        "admin1": "Rondônia",
+        "country": "Brazil",
+        "lat": -11.53,
+        "lon": -61.02,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal de Espigão d'Oeste 2020; referência da sede municipal aproximada, não coordenada da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-extracao-ilegal-de-madeira-em-terras-indigenas-de-rondonia/",
+          "published_at": "2026-11-25",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Arco da Mata",
+        "Espigão d'Oeste",
+        "Roosevelt",
+        "Parque do Aripuanã"
+      ],
+      "evidence_notes": "Confirmed execution of three search warrants; underlying alleged offences not adjudicated. Past arrests referenced as investigation history, not November 24 outcomes. Indigenous lands are alleged origin of timber, not warrant execution point. Separate dated action; investigation link to other operations unconfirmed."
+    },
+    {
+      "id": "BR-RO-2026-1111-12-HARPIA",
+      "title": {
+        "pt": "Operação Harpia combate mineração ilegal em terras indígenas",
+        "en": "Harpia operation targets illegal mining on Indigenous Lands",
+        "es": "Operativo Harpia combate minería ilegal en tierras indígenas"
+      },
+      "summary": {
+        "pt": "Nos dias 11 e 12 de novembro, PF e Ibama realizaram a Operação Harpia nas TIs Roosevelt e Parque do Aripuanã, na região de Espigão d'Oeste. As equipes inutilizaram uma caminhonete, sete motores estacionários, três geradores e dois acampamentos utilizados na extração ilegal de minério. Não foram divulgadas prisões.",
+        "en": "On November 11–12, Federal Police and Ibama conducted Operation Harpia in Roosevelt and Parque do Aripuanã Indigenous Lands near Espigão d'Oeste. The agencies disabled one pickup truck, seven stationary engines, three generators and two camps used in illegal mineral extraction. No arrests were reported.",
+        "es": "El 11 y 12 de noviembre, la Policía Federal e Ibama realizaron el operativo Harpia en las tierras indígenas Roosevelt y Parque do Aripuanã, en la región de Espigão d'Oeste. Inutilizaron una camioneta, siete motores estacionarios, tres generadores y dos campamentos usados en la extracción ilegal de minerales. No se informaron detenciones."
+      },
+      "case_context": {
+        "pt": "[O] Nos dias 11 e 12 de novembro, PF e Ibama realizaram a Operação Harpia nas TIs Roosevelt e Parque do Aripuanã, na região de Espigão d'Oeste. As equipes inutilizaram uma caminhonete, sete motores estacionários, três geradores e dois acampamentos utilizados na extração ilegal de minério. Não foram divulgadas prisões.\nFontes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-a-extracao-ilegal-de-minerio-em-terras-indigenas",
+        "en": "[O] On November 11–12, Federal Police and Ibama conducted Operation Harpia in Roosevelt and Parque do Aripuanã Indigenous Lands near Espigão d'Oeste. The agencies disabled one pickup truck, seven stationary engines, three generators and two camps used in illegal mineral extraction. No arrests were reported.\nSources: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-a-extracao-ilegal-de-minerio-em-terras-indigenas",
+        "es": "[O] El 11 y 12 de noviembre, la Policía Federal e Ibama realizaron el operativo Harpia en las tierras indígenas Roosevelt y Parque do Aripuanã, en la región de Espigão d'Oeste. Inutilizaron una camioneta, siete motores estacionarios, tres generadores y dos campamentos usados en la extracción ilegal de minerales. No se informaron detenciones.\nFuentes: [O] https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-a-extracao-ilegal-de-minerio-em-terras-indigenas"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": "Harpia",
+      "agencies": [
+        "Polícia Federal",
+        "Ibama"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "HIGH",
+      "legal_status_note": "Officially reported interdiction of mining infrastructure; no individual guilt determination. No arrests reported. Distinct from Fornalha 24–25 September; no count allocation by Indigenous Land, reference pin only.",
+      "occurred_at": "2026-11-12",
+      "occurred_at_precision": "verified range 2026-11-11 to 2026-11-12; end day used as reference",
+      "published_at": "2026-11-16",
+      "added_at": "2026-12-30T13:13:39.602Z",
+      "updated_at": "2026-12-30T13:13:39.602Z",
+      "backfill": true,
+      "location": {
+        "name": "TIs Roosevelt e Parque do Aripuanã (referência de Espigão d'Oeste)",
+        "admin1": "Rondônia",
+        "country": "Brazil",
+        "lat": -11.53,
+        "lon": -61.02,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal de Espigão d'Oeste 2020; referência da sede municipal aproximada, não coordenada da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Terras Indígenas Roosevelt e Parque do Aripuanã"
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Federal",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/11/pf-combate-a-extracao-ilegal-de-minerio-em-terras-indigenas",
+          "published_at": "2026-11-16",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Harpia",
+        "Espigão d'Oeste",
+        "Roosevelt",
+        "Parque do Aripuanã"
+      ],
+      "evidence_notes": "Officially reported interdiction of mining infrastructure; no individual guilt determination. No arrests reported. Distinct from Fornalha 24–25 September; no count allocation by Indigenous Land, reference pin only."
+    },
     {
       "id": "PE-HUA-UCY-2026-1204-06-GUARDIAMARINA-SAN-MARTIN",
       "title": {

@@ -1,8 +1,145 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-31T13:13:48.364Z",
+  "generated_at": "2026-12-31T21:13:49.046Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "EC-ZCH-2026-1121-PANGUI-PUBLICATION",
+      "title": {
+        "pt": "Exército relata inutilização de seis dragas na região de El Pangui",
+        "en": "Army reports disabling six dredges in the El Pangui area",
+        "es": "Ejército informa la inutilización de seis dragas en la región de El Pangui"
+      },
+      "summary": {
+        "pt": "Em comunicado publicado em 21 de novembro, o Exército equatoriano informou a inutilização de seis dragas, sete motores de sucção e um acampamento associado à mineração ilegal. Estimou impacto econômico de USD 80 mil, não dinheiro apreendido. A data exata do fato e detenções não foram informadas.",
+        "en": "In a statement published November 21, the Ecuadorian Army reported disabling six dredges, seven suction motors and one camp associated with illegal mining. It estimated USD 80,000 in economic impact, not cash seized. The exact field date and arrests were not reported.",
+        "es": "En un comunicado publicado el 21 de noviembre, el Ejército ecuatoriano informó la inutilización de seis dragas, siete motores de succión y un campamento asociado con la minería ilegal. Estimó una afectación económica de USD 80.000, no efectivo incautado. No se informó fecha exacta de la intervención ni detenciones."
+      },
+      "case_context": {
+        "pt": "[O] Em comunicado publicado em 21 de novembro, o Exército equatoriano informou a inutilização de seis dragas, sete motores de sucção e um acampamento associado à mineração ilegal. Estimou impacto econômico de USD 80 mil, não dinheiro apreendido. A data exata do fato e detenções não foram informadas.\nFontes: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3023 | [O] https://www.eluniverso.com/politica/seguridad/militares-ejecutaron-operativos-contra-actividades-ilicitas-y-apoyaron-el-traslado-de-material-electoral-en-la-amazonia-nota/",
+        "en": "[O] In a statement published November 21, the Ecuadorian Army reported disabling six dredges, seven suction motors and one camp associated with illegal mining. It estimated USD 80,000 in economic impact, not cash seized. The exact field date and arrests were not reported.\nSources: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3023 | [O] https://www.eluniverso.com/politica/seguridad/militares-ejecutaron-operativos-contra-actividades-ilicitas-y-apoyaron-el-traslado-de-material-electoral-en-la-amazonia-nota/",
+        "es": "[O] En un comunicado publicado el 21 de noviembre, el Ejército ecuatoriano informó la inutilización de seis dragas, siete motores de succión y un campamento asociado con la minería ilegal. Estimó una afectación económica de USD 80.000, no efectivo incautado. No se informó fecha exacta de la intervención ni detenciones.\nFuentes: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3023 | [O] https://www.eluniverso.com/politica/seguridad/militares-ejecutaron-operativos-contra-actividades-ilicitas-y-apoyaron-el-traslado-de-material-electoral-en-la-amazonia-nota/"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ejército Ecuatoriano"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Officially reported enforcement results; no arrests or individual guilt established in the statement.",
+      "occurred_at": null,
+      "occurred_at_precision": "field date not explicitly stated; publication date separate",
+      "published_at": "2026-11-21",
+      "added_at": "2026-12-31T21:13:49.046Z",
+      "updated_at": "2026-12-31T21:13:49.046Z",
+      "backfill": true,
+      "location": {
+        "name": "Região de El Pangui / Yantzaza (referência cantonal)",
+        "admin1": "Zamora Chinchipe",
+        "country": "Ecuador",
+        "lat": -3.62,
+        "lon": -78.59,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "INEC canton code 1906, El Pangui, Zamora Chinchipe; UTPL 2015 p.21 approximate urban reference. El Pincho is associated with neighboring Yantzaza in local geographic documents; not precise enforcement site."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Ejército Ecuatoriano",
+          "url": "https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3023",
+          "published_at": "2026-11-21",
+          "source_type": "official",
+          "language": "es"
+        },
+        {
+          "publisher": "El Universo",
+          "url": "https://www.eluniverso.com/politica/seguridad/militares-ejecutaron-operativos-contra-actividades-ilicitas-y-apoyaron-el-traslado-de-material-electoral-en-la-amazonia-nota/",
+          "published_at": "2026-11-22",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "El Pangui",
+        "Zamora Chinchipe",
+        "El Pincho"
+      ],
+      "evidence_notes": "Army page hashtag says Morona Santiago but body specifies El Pangui; El Universo confirms Zamora Chinchipe. Separate report with different tally from 3006, no sum of shared categories or assumed crosswalk. December 30 reports have a different tally and remain under review."
+    },
+    {
+      "id": "EC-ZCH-2026-1119-PANGUI-PUBLICATION",
+      "title": {
+        "pt": "Exército interdita equipamentos de mineração ilegal na região de El Pangui",
+        "en": "Army disables illegal-mining equipment in the El Pangui area",
+        "es": "Ejército inhabilita equipos de minería ilegal en la región de El Pangui"
+      },
+      "summary": {
+        "pt": "Comunicado do Exército equatoriano datado de 18 de novembro e publicado no portal em 19 de novembro relata destruição de uma escavadeira, inutilização de uma classificadora e um motor de sucção, além de 500 galões de diesel e um acampamento associado à extração ilícita. A data explícita do fato e detenções não foram informadas.",
+        "en": "An Ecuadorian Army statement dated November 18 and posted on the portal November 19 reports destruction of one excavator, disabling of one classifier and one suction motor, as well as 500 gallons of diesel and a camp associated with illicit extraction. An explicit field date and arrests were not reported.",
+        "es": "Un comunicado del Ejército ecuatoriano fechado el 18 de noviembre y publicado en el portal el 19 de noviembre informa la destrucción de una excavadora, la inutilización de una clasificadora y un motor de succión, además de 500 galones de diésel y un campamento asociado con la extracción ilícita. No se informó fecha explícita de la intervención ni detenciones."
+      },
+      "case_context": {
+        "pt": "[O] Comunicado do Exército equatoriano datado de 18 de novembro e publicado no portal em 19 de novembro relata destruição de uma escavadeira, inutilização de uma classificadora e um motor de sucção, além de 500 galões de diesel e um acampamento associado à extração ilícita. A data explícita do fato e detenções não foram informadas.\nFontes: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3006",
+        "en": "[O] An Ecuadorian Army statement dated November 18 and posted on the portal November 19 reports destruction of one excavator, disabling of one classifier and one suction motor, as well as 500 gallons of diesel and a camp associated with illicit extraction. An explicit field date and arrests were not reported.\nSources: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3006",
+        "es": "[O] Un comunicado del Ejército ecuatoriano fechado el 18 de noviembre y publicado en el portal el 19 de noviembre informa la destrucción de una excavadora, la inutilización de una clasificadora y un motor de succión, además de 500 galones de diésel y un campamento asociado con la extracción ilícita. No se informó fecha explícita de la intervención ni detenciones.\nFuentes: [O] https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3006"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Ejército Ecuatoriano"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Officially reported enforcement results; no arrests or individual guilt established in the statement.",
+      "occurred_at": null,
+      "occurred_at_precision": "field date not explicitly stated; publication date separate",
+      "published_at": "2026-11-19",
+      "added_at": "2026-12-31T21:13:49.046Z",
+      "updated_at": "2026-12-31T21:13:49.046Z",
+      "backfill": true,
+      "location": {
+        "name": "Região de El Pangui / Yantzaza (referência cantonal)",
+        "admin1": "Zamora Chinchipe",
+        "country": "Ecuador",
+        "lat": -3.62,
+        "lon": -78.59,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "INEC canton code 1906, El Pangui, Zamora Chinchipe; UTPL 2015 p.21 approximate urban reference. El Pincho is associated with neighboring Yantzaza in local geographic documents; not precise enforcement site."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Ejército Ecuatoriano",
+          "url": "https://www.ejercitoecuatoriano.mil.ec/index.php/galeria/noticias/3006",
+          "published_at": "2026-11-19",
+          "source_type": "official",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "El Pangui",
+        "Zamora Chinchipe",
+        "El Pincho"
+      ],
+      "evidence_notes": "Source 3006 header shows November 19, body date November 18. Title has concatenated unrelated text; body consistently reports El Pincho. Results differ from official November 21 report 3023; no explicit linkage, no additive total inferred."
+    },
     {
       "id": "BR-AM-2026-1127-AMATURA-PIRARUCU",
       "title": {

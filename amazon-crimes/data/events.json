@@ -1,8 +1,157 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-30T21:13:52.309Z",
+  "generated_at": "2026-12-31T13:13:48.364Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "BR-AM-2026-1127-AMATURA-PIRARUCU",
+      "title": {
+        "pt": "Apreensão de 1.841 kg de pirarucu em Amaturá",
+        "en": "Seizure of 1,841 kg of pirarucu in Amaturá",
+        "es": "Incautación de 1.841 kg de pirarucú en Amaturá"
+      },
+      "summary": {
+        "pt": "Em 27 de novembro, a PMAM apreendeu 1.841 kg de pirarucu em uma embarcação no rio Solimões, em Amaturá, após denúncia de transporte irregular encaminhada pela Secretaria Municipal de Meio Ambiente. Um homem foi preso e encaminhado à Polícia Civil. A origem em área sem plano de manejo e a falta de autorização foram relatadas como suspeitas; origem e destino específicos não confirmados.",
+        "en": "On November 27, Amazonas Military Police seized 1,841 kg of pirarucu aboard a vessel on the Solimões River in Amaturá after a report of irregular transport referred by the municipal environmental department. One man was arrested and referred to Civil Police. Origin in an area without a management plan and lack of authorization were reported allegations; specific origin and destination are unconfirmed.",
+        "es": "El 27 de noviembre, la Policía Militar del Amazonas incautó 1.841 kg de pirarucú a bordo de una embarcación en el río Solimões, en Amaturá, tras una denuncia de transporte irregular remitida por la Secretaría Municipal de Medio Ambiente. Un hombre fue detenido y remitido a la Policía Civil. El origen en una zona sin plan de manejo y la falta de autorización se señalaron como sospechas; el origen y destino específicos no están confirmados."
+      },
+      "primary_crime_type": "ILLEGAL_FISHING",
+      "agencies": [
+        "Polícia Militar do Amazonas",
+        "Secretaria Municipal de Meio Ambiente de Amaturá",
+        "Polícia Civil do Amazonas"
+      ],
+      "validation_status": "CONFIRMED",
+      "legal_status_note": "Officially reported seizure and arrest, not proof of guilt or confirmed source of the fish.",
+      "occurred_at": "2026-11-27",
+      "published_at": "2026-11-30",
+      "location": {
+        "name": "Amaturá — rio Solimões (referência municipal)",
+        "admin1": "Amazonas",
+        "country": "Brazil",
+        "lat": -3.36,
+        "lon": -68.2,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal estatístico de Amaturá 2007: coordenadas arredondadas da sede, não do local da apreensão."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "sources": [
+        {
+          "publisher": "Polícia Militar do Amazonas",
+          "url": "https://www.pm.am.gov.br/portal/noticia/em_amatura__pmam_prende_h-21651",
+          "published_at": "2026-11-30",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "keywords": [
+        "Amaturá",
+        "pirarucu",
+        "Arapaima gigas",
+        "Alto Solimões"
+      ],
+      "evidence_notes": "PMAM reports 1,841 kg; documents and capture locality not independently verified. No inference of cross-border transport; distinct from other Solimões events.",
+      "case_context": {
+        "pt": "[O] Em 27 de novembro, a PMAM apreendeu 1.841 kg de pirarucu em uma embarcação no rio Solimões, em Amaturá, após denúncia de transporte irregular encaminhada pela Secretaria Municipal de Meio Ambiente. Um homem foi preso e encaminhado à Polícia Civil. A origem em área sem plano de manejo e a falta de autorização foram relatadas como suspeitas; origem e destino específicos não confirmados.\nFontes: [O] https://www.pm.am.gov.br/portal/noticia/em_amatura__pmam_prende_h-21651",
+        "en": "[O] On November 27, Amazonas Military Police seized 1,841 kg of pirarucu aboard a vessel on the Solimões River in Amaturá after a report of irregular transport referred by the municipal environmental department. One man was arrested and referred to Civil Police. Origin in an area without a management plan and lack of authorization were reported allegations; specific origin and destination are unconfirmed.\nSources: [O] https://www.pm.am.gov.br/portal/noticia/em_amatura__pmam_prende_h-21651",
+        "es": "[O] El 27 de noviembre, la Policía Militar del Amazonas incautó 1.841 kg de pirarucú a bordo de una embarcación en el río Solimões, en Amaturá, tras una denuncia de transporte irregular remitida por la Secretaría Municipal de Medio Ambiente. Un hombre fue detenido y remitido a la Policía Civil. El origen en una zona sin plan de manejo y la falta de autorización se señalaron como sospechas; el origen y destino específicos no están confirmados.\nFuentes: [O] https://www.pm.am.gov.br/portal/noticia/em_amatura__pmam_prende_h-21651"
+      },
+      "crime_types": [
+        "ILLEGAL_FISHING"
+      ],
+      "operation_name": null,
+      "priority": "HIGH",
+      "occurred_at_precision": "day",
+      "added_at": "2026-12-31T13:13:48.364Z",
+      "updated_at": "2026-12-31T13:13:48.364Z",
+      "backfill": true,
+      "cross_border": false,
+      "source_media": []
+    },
+    {
+      "id": "PE-MDD-2026-1229-TAMBOPATA",
+      "title": {
+        "pt": "Fiscalização contra mineração ilegal na Reserva Nacional Tambopata",
+        "en": "Illegal mining enforcement in Tambopata National Reserve",
+        "es": "Operativo contra minería ilegal en la Reserva Nacional Tambopata"
+      },
+      "summary": {
+        "pt": "Em 29 de dezembro, a Fiscalía Ambiental de Madre de Dios, a Polícia Nacional e o Exército localizaram cinco balsas utilizadas na suposta mineração ilegal na Reserva Nacional Tambopata e detiveram uma pessoa, segundo reportagens de 30 de dezembro que citam o Ministério Público. A promotoria determinou a inutilização das balsas e demais equipamentos. A conclusão dessa medida não foi confirmada diretamente na fonte oficial.",
+        "en": "On December 29, Madre de Dios environmental prosecutors, National Police and Army located five rafts used in suspected illegal mining within Tambopata National Reserve and detained one person, according to December 30 reports citing the public prosecutor's office. Prosecutors ordered the rafts and other equipment disabled. Completion of that measure was not verified directly in the official source.",
+        "es": "El 29 de diciembre, la Fiscalía Ambiental de Madre de Dios, la Policía Nacional y el Ejército localizaron cinco balsas utilizadas en presunta minería ilegal en la Reserva Nacional Tambopata y detuvieron a una persona, según reportes del 30 de diciembre que citan al Ministerio Público. La fiscalía dispuso la inutilización de las balsas y otros equipos. No se verificó directamente en la fuente oficial la ejecución de esa medida."
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "agencies": [
+        "Fiscalía Especializada en Materia Ambiental de Madre de Dios",
+        "Policía Nacional del Perú",
+        "Ejército del Perú"
+      ],
+      "validation_status": "VALIDATED",
+      "legal_status_note": "Press reports citing prosecutor's account; one detention for investigation, no guilt established. Disabling ordered, not independently verified as completed.",
+      "occurred_at": "2026-12-29",
+      "published_at": "2026-12-30",
+      "location": {
+        "name": "Reserva Nacional Tambopata — referência regional",
+        "admin1": "Madre de Dios",
+        "country": "Peru",
+        "lat": -12.9,
+        "lon": -69.3,
+        "precision": "protected_area_regional_approximate",
+        "geo_source": "Referência regional da reserva já utilizada em registros canônicos, não coordenadas da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": true,
+        "name": "Reserva Nacional Tambopata"
+      },
+      "sources": [
+        {
+          "publisher": "Acta Minera",
+          "url": "https://actaminera.pe/notas/fiscalia-inutiliza-cinco-balsas-tracas-en-la-reserva-nacional-d2b897.html",
+          "published_at": "2026-12-30",
+          "source_type": "media_with_official_source",
+          "language": "es"
+        },
+        {
+          "publisher": "Rumbo Minero",
+          "url": "https://www.rumbominero.com/peru/noticias/mineria/fiscalia-operativo-mineria-ilegal-reserva-nacional-tambopata/",
+          "published_at": "2026-12-30",
+          "source_type": "media_with_official_source",
+          "language": "es"
+        },
+        {
+          "publisher": "Evidencia.pe",
+          "url": "https://evidencia.pe/madre-de-dios-operativo-mineria-ilegal-inambari-perdidas-23-millones/",
+          "published_at": "2026-12-30",
+          "source_type": "news",
+          "language": "es"
+        }
+      ],
+      "keywords": [
+        "Tambopata",
+        "Madre de Dios",
+        "FEMA"
+      ],
+      "evidence_notes": "Acta Minera links Ministerio Público notice 1493202; official URL not accessible during verification. Evidencia describes a broader December 29 Inambari operation with same detention and agencies; likely overlap, so not counted separately and wider totals not attributed to the reserve. Distinct from Dec 27–28 reports.",
+      "case_context": {
+        "pt": "[O] Em 29 de dezembro, a Fiscalía Ambiental de Madre de Dios, a Polícia Nacional e o Exército localizaram cinco balsas utilizadas na suposta mineração ilegal na Reserva Nacional Tambopata e detiveram uma pessoa, segundo reportagens de 30 de dezembro que citam o Ministério Público. A promotoria determinou a inutilização das balsas e demais equipamentos. A conclusão dessa medida não foi confirmada diretamente na fonte oficial.\nFontes: [O] https://actaminera.pe/notas/fiscalia-inutiliza-cinco-balsas-tracas-en-la-reserva-nacional-d2b897.html | [O] https://www.rumbominero.com/peru/noticias/mineria/fiscalia-operativo-mineria-ilegal-reserva-nacional-tambopata/ | [O] https://evidencia.pe/madre-de-dios-operativo-mineria-ilegal-inambari-perdidas-23-millones/",
+        "en": "[O] On December 29, Madre de Dios environmental prosecutors, National Police and Army located five rafts used in suspected illegal mining within Tambopata National Reserve and detained one person, according to December 30 reports citing the public prosecutor's office. Prosecutors ordered the rafts and other equipment disabled. Completion of that measure was not verified directly in the official source.\nSources: [O] https://actaminera.pe/notas/fiscalia-inutiliza-cinco-balsas-tracas-en-la-reserva-nacional-d2b897.html | [O] https://www.rumbominero.com/peru/noticias/mineria/fiscalia-operativo-mineria-ilegal-reserva-nacional-tambopata/ | [O] https://evidencia.pe/madre-de-dios-operativo-mineria-ilegal-inambari-perdidas-23-millones/",
+        "es": "[O] El 29 de diciembre, la Fiscalía Ambiental de Madre de Dios, la Policía Nacional y el Ejército localizaron cinco balsas utilizadas en presunta minería ilegal en la Reserva Nacional Tambopata y detuvieron a una persona, según reportes del 30 de diciembre que citan al Ministerio Público. La fiscalía dispuso la inutilización de las balsas y otros equipos. No se verificó directamente en la fuente oficial la ejecución de esa medida.\nFuentes: [O] https://actaminera.pe/notas/fiscalia-inutiliza-cinco-balsas-tracas-en-la-reserva-nacional-d2b897.html | [O] https://www.rumbominero.com/peru/noticias/mineria/fiscalia-operativo-mineria-ilegal-reserva-nacional-tambopata/ | [O] https://evidencia.pe/madre-de-dios-operativo-mineria-ilegal-inambari-perdidas-23-millones/"
+      },
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "priority": "HIGH",
+      "occurred_at_precision": "day",
+      "added_at": "2026-12-31T13:13:48.364Z",
+      "updated_at": "2026-12-31T13:13:48.364Z",
+      "backfill": true,
+      "cross_border": false,
+      "source_media": []
+    },
     {
       "id": "BR-RO-2026-1202-03-ESCUDO-AMAZONICO",
       "title": {

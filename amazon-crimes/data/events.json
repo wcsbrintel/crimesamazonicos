@@ -1,8 +1,76 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2026-12-31T21:13:49.046Z",
+  "generated_at": "2027-01-01T13:13:39.262Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "PE-LOR-2026-1001-MARANON-PUBLICATION",
+      "title": {
+        "pt": "Interdição fluvial de materiais suspeitos de mineração ilegal no Marañón",
+        "en": "River interdiction of suspected illegal-mining materials on the Marañón",
+        "es": "Interdicción fluvial de materiales presuntamente vinculados a minería ilegal en el Marañón"
+      },
+      "summary": {
+        "pt": "Em informe publicado em 1º de outubro de 2026, a Marinha do Peru, a Fiscalía Ambiental e a Polícia Nacional relataram uma intervenção no rio Marañón, região de Nauta. Por determinação da autoridade competente, foram destruídos uma embarcação e materiais encontrados na margem, suspeitos de vínculo com a mineração ilegal. Duas pessoas foram encaminhadas à polícia para diligências. A origem alegada do material não foi confirmada e não foi informada a data exata do fato.",
+        "en": "In a report published October 1, 2026, the Peruvian Navy, environmental prosecutors and national police described an intervention on the Marañón River in the Nauta region. By order of the competent authority, a vessel and riverside materials suspected of links to illegal mining were destroyed. Two people were referred to police for further proceedings. The claimed origin of the materials was not verified and the exact field date was not reported.",
+        "es": "En un informe publicado el 1 de octubre de 2026, la Marina del Perú, la Fiscalía Ambiental y la Policía Nacional informaron de una intervención en el río Marañón, región de Nauta. Por disposición de la autoridad competente, se destruyeron una embarcación y materiales encontrados en la ribera, presuntamente vinculados a minería ilegal. Dos personas fueron puestas a disposición policial para diligencias. No se verificó el origen declarado de los materiales ni se informó la fecha exacta del hecho."
+      },
+      "case_context": {
+        "pt": "[O] Em informe publicado em 1º de outubro de 2026, a Marinha do Peru, a Fiscalía Ambiental e a Polícia Nacional relataram uma intervenção no rio Marañón, região de Nauta. Por determinação da autoridade competente, foram destruídos uma embarcação e materiais encontrados na margem, suspeitos de vínculo com a mineração ilegal. Duas pessoas foram encaminhadas à polícia para diligências. A origem alegada do material não foi confirmada e não foi informada a data exata do fato.\nFontes: [O] https://www.dicapi.mil.pe/noticias/unidad-de-control-fluvial-rio-amazonas-realiza-intervencion-contra-la-mineria-ilegal-en-el-rio-maranon",
+        "en": "[O] In a report published October 1, 2026, the Peruvian Navy, environmental prosecutors and national police described an intervention on the Marañón River in the Nauta region. By order of the competent authority, a vessel and riverside materials suspected of links to illegal mining were destroyed. Two people were referred to police for further proceedings. The claimed origin of the materials was not verified and the exact field date was not reported.\nSources: [O] https://www.dicapi.mil.pe/noticias/unidad-de-control-fluvial-rio-amazonas-realiza-intervencion-contra-la-mineria-ilegal-en-el-rio-maranon",
+        "es": "[O] En un informe publicado el 1 de octubre de 2026, la Marina del Perú, la Fiscalía Ambiental y la Policía Nacional informaron de una intervención en el río Marañón, región de Nauta. Por disposición de la autoridad competente, se destruyeron una embarcación y materiales encontrados en la ribera, presuntamente vinculados a minería ilegal. Dos personas fueron puestas a disposición policial para diligencias. No se verificó el origen declarado de los materiales ni se informó la fecha exacta del hecho.\nFuentes: [O] https://www.dicapi.mil.pe/noticias/unidad-de-control-fluvial-rio-amazonas-realiza-intervencion-contra-la-mineria-ilegal-en-el-rio-maranon"
+      },
+      "primary_crime_type": "ILLEGAL_MINING",
+      "crime_types": [
+        "ILLEGAL_MINING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Marina de Guerra del Perú / DICAPI",
+        "Fiscalía Especializada en Materia Ambiental",
+        "Policía Nacional del Perú"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Officially reported interdiction; referral for further investigation is not a finding of guilt or confirmed detention status. Alleged origin not independently verified.",
+      "occurred_at": null,
+      "occurred_at_precision": "exact operation day not reported",
+      "published_at": "2026-10-01",
+      "added_at": "2027-01-01T13:13:39.262Z",
+      "updated_at": "2027-01-01T13:13:39.262Z",
+      "backfill": true,
+      "location": {
+        "name": "Rio Marañón (referência regional de Nauta)",
+        "admin1": "Loreto",
+        "country": "Peru",
+        "lat": -4.5,
+        "lon": -73.6,
+        "precision": "regional_reference_approximate",
+        "geo_source": "Referência regional de Nauta já adotada na base canônica; não é a coordenada da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "DICAPI — Marina de Guerra del Perú",
+          "url": "https://www.dicapi.mil.pe/noticias/unidad-de-control-fluvial-rio-amazonas-realiza-intervencion-contra-la-mineria-ilegal-en-el-rio-maranon",
+          "published_at": "2026-10-01",
+          "source_type": "official",
+          "language": "es"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Marañón",
+        "Nauta",
+        "Loreto",
+        "minería ilegal"
+      ],
+      "evidence_notes": "Full official indexed report, publication date only. No quantity of material, specific mineral, independent provenance verification or case outcome provided. Separate from October 28–31 Alto Nanay and 2025 Nauta timber action."
+    },
     {
       "id": "EC-ZCH-2026-1121-PANGUI-PUBLICATION",
       "title": {

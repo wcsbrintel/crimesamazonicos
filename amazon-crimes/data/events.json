@@ -1,8 +1,138 @@
 {
   "schema_version": "0.6.9",
-  "generated_at": "2027-01-01T13:13:39.262Z",
+  "generated_at": "2027-01-01T21:13:50.633Z",
   "note": "Canonical Amazon Crimes event database. Maintained in GitHub and published automatically to the dashboard after validation.",
   "events": [
+    {
+      "id": "BR-PA-2026-1130-ABEL-FIGUEIREDO-TIMBER",
+      "title": {
+        "pt": "PRF apreende 45 m³ de madeira sem documentação em Abel Figueiredo",
+        "en": "Federal Highway Police seize 45 m³ of undocumented timber in Abel Figueiredo",
+        "es": "Policía Federal de Carreteras incauta 45 m³ de madera sin documentación en Abel Figueiredo"
+      },
+      "summary": {
+        "pt": "Em 30 de novembro, a PRF apreendeu 45 m³ de madeira serrada nativa em Abel Figueiredo, no Pará, por falta de registro ambiental que amparasse o transporte. O material foi encaminhado à Secretaria Municipal de Meio Ambiente. A publicação não especifica espécies, procedência, destino comercial ou detenções.",
+        "en": "On November 30, Federal Highway Police seized 45 m³ of native sawn timber in Abel Figueiredo, Pará, because the required environmental transport record was absent. The material was transferred to the municipal environmental authority. Species, origin, commercial destination and arrests were not specified.",
+        "es": "El 30 de noviembre, la Policía Federal de Carreteras incautó 45 m³ de madera aserrada nativa en Abel Figueiredo, Pará, por ausencia del registro ambiental exigido para el transporte. El material fue remitido a la autoridad ambiental municipal. No se precisaron especies, procedencia, destino comercial ni detenciones."
+      },
+      "case_context": {
+        "pt": "[O] Em 30 de novembro, a PRF apreendeu 45 m³ de madeira serrada nativa em Abel Figueiredo, no Pará, por falta de registro ambiental que amparasse o transporte. O material foi encaminhado à Secretaria Municipal de Meio Ambiente. A publicação não especifica espécies, procedência, destino comercial ou detenções.\nFontes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/prf-apreende-45-m3-de-madeira-ilegal-na-br-222-em-abel-figueiredo-pa",
+        "en": "[O] On November 30, Federal Highway Police seized 45 m³ of native sawn timber in Abel Figueiredo, Pará, because the required environmental transport record was absent. The material was transferred to the municipal environmental authority. Species, origin, commercial destination and arrests were not specified.\nSources: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/prf-apreende-45-m3-de-madeira-ilegal-na-br-222-em-abel-figueiredo-pa",
+        "es": "[O] El 30 de noviembre, la Policía Federal de Carreteras incautó 45 m³ de madera aserrada nativa en Abel Figueiredo, Pará, por ausencia del registro ambiental exigido para el transporte. El material fue remitido a la autoridad ambiental municipal. No se precisaron especies, procedencia, destino comercial ni detenciones.\nFuentes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/prf-apreende-45-m3-de-madeira-ilegal-na-br-222-em-abel-figueiredo-pa"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Polícia Rodoviária Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Official seizure report, not adjudicated guilt. No verified provenance, destination or relationship to Eixo 163 (different reported location). Municipal seat reference only.",
+      "occurred_at": "2026-11-30",
+      "occurred_at_precision": "day verified",
+      "published_at": "2026-12-01",
+      "added_at": "2027-01-01T21:13:50.633Z",
+      "updated_at": "2027-01-01T21:13:50.633Z",
+      "backfill": true,
+      "location": {
+        "name": "Abel Figueiredo (referência municipal)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -4.95,
+        "lon": -48.4,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal 2020: https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2020/PA/abel_figueiredo/1500131_MM.pdf — referência aproximada da sede, não coordenada da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/dezembro/prf-apreende-45-m3-de-madeira-ilegal-na-br-222-em-abel-figueiredo-pa",
+          "published_at": "2026-12-01",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Abel Figueiredo",
+        "madeira",
+        "PRF"
+      ],
+      "evidence_notes": "Official seizure report, not adjudicated guilt. No verified provenance, destination or relationship to Eixo 163 (different reported location). Municipal seat reference only."
+    },
+    {
+      "id": "BR-PA-2026-1106-MAE-DO-RIO-TIMBER",
+      "title": {
+        "pt": "PRF apreende 30 m³ de madeira com divergências documentais em Mãe do Rio",
+        "en": "Federal Highway Police seize 30 m³ of timber with documentation discrepancies in Mãe do Rio",
+        "es": "Policía Federal de Carreteras incauta 30 m³ de madera con discrepancias documentales en Mãe do Rio"
+      },
+      "summary": {
+        "pt": "Em 6 de novembro, a PRF apreendeu 30 m³ de madeira serrada em Mãe do Rio, Pará. A fiscalização informou divergências entre a carga e a guia florestal, citando jatobá, muirapiranga e cedrinho. O caso foi encaminhado à autoridade ambiental e à Justiça. Não foram informados nomes científicos, origem, destino ou prisões.",
+        "en": "On November 6, Federal Highway Police seized 30 m³ of sawn timber in Mãe do Rio, Pará. Inspectors reported discrepancies between the cargo and its forestry documentation, naming jatobá, muirapiranga and cedrinho. The case was referred to environmental and judicial authorities. Scientific names, origin, destination and arrests were not reported.",
+        "es": "El 6 de noviembre, la Policía Federal de Carreteras incautó 30 m³ de madera aserrada en Mãe do Rio, Pará. La inspección informó discrepancias entre la carga y la guía forestal, mencionando jatobá, muirapiranga y cedrinho. El caso fue remitido a las autoridades ambientales y judiciales. No se informaron nombres científicos, procedencia, destino ni detenciones."
+      },
+      "case_context": {
+        "pt": "[O] Em 6 de novembro, a PRF apreendeu 30 m³ de madeira serrada em Mãe do Rio, Pará. A fiscalização informou divergências entre a carga e a guia florestal, citando jatobá, muirapiranga e cedrinho. O caso foi encaminhado à autoridade ambiental e à Justiça. Não foram informados nomes científicos, origem, destino ou prisões.\nFontes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/novembro/prf-apreende-30-m3-de-madeira-irregular-na-br-010-em-mae-do-rio-pa",
+        "en": "[O] On November 6, Federal Highway Police seized 30 m³ of sawn timber in Mãe do Rio, Pará. Inspectors reported discrepancies between the cargo and its forestry documentation, naming jatobá, muirapiranga and cedrinho. The case was referred to environmental and judicial authorities. Scientific names, origin, destination and arrests were not reported.\nSources: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/novembro/prf-apreende-30-m3-de-madeira-irregular-na-br-010-em-mae-do-rio-pa",
+        "es": "[O] El 6 de noviembre, la Policía Federal de Carreteras incautó 30 m³ de madera aserrada en Mãe do Rio, Pará. La inspección informó discrepancias entre la carga y la guía forestal, mencionando jatobá, muirapiranga y cedrinho. El caso fue remitido a las autoridades ambientales y judiciales. No se informaron nombres científicos, procedencia, destino ni detenciones.\nFuentes: [O] https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/novembro/prf-apreende-30-m3-de-madeira-irregular-na-br-010-em-mae-do-rio-pa"
+      },
+      "primary_crime_type": "ILLEGAL_LOGGING",
+      "crime_types": [
+        "ILLEGAL_LOGGING"
+      ],
+      "operation_name": null,
+      "agencies": [
+        "Polícia Rodoviária Federal"
+      ],
+      "validation_status": "CONFIRMED",
+      "priority": "MEDIUM",
+      "legal_status_note": "Official seizure and reported document discrepancy; no adjudication. Vernacular timber names preserved without scientific identification. Municipal seat reference only.",
+      "occurred_at": "2026-11-06",
+      "occurred_at_precision": "day verified",
+      "published_at": "2026-11-09",
+      "added_at": "2027-01-01T21:13:50.633Z",
+      "updated_at": "2027-01-01T21:13:50.633Z",
+      "backfill": true,
+      "location": {
+        "name": "Mãe do Rio (referência municipal)",
+        "admin1": "Pará",
+        "country": "Brazil",
+        "lat": -2.05,
+        "lon": -47.55,
+        "precision": "municipality_or_region_reference_approximate",
+        "geo_source": "IBGE, mapa municipal 2020: https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2020/PA/mae_do_rio/1504059_MM.pdf — referência aproximada da sede, não coordenada da intervenção."
+      },
+      "protected_area": {
+        "is_protected_area": false,
+        "name": null
+      },
+      "cross_border": false,
+      "sources": [
+        {
+          "publisher": "Polícia Rodoviária Federal",
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/para/2026/novembro/prf-apreende-30-m3-de-madeira-irregular-na-br-010-em-mae-do-rio-pa",
+          "published_at": "2026-11-09",
+          "source_type": "official",
+          "language": "pt"
+        }
+      ],
+      "source_media": [],
+      "keywords": [
+        "Mãe do Rio",
+        "madeira",
+        "PRF"
+      ],
+      "evidence_notes": "Official seizure and reported document discrepancy; no adjudication. Vernacular timber names preserved without scientific identification. Municipal seat reference only."
+    },
     {
       "id": "PE-LOR-2026-1001-MARANON-PUBLICATION",
       "title": {
